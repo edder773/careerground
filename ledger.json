@@ -785,14 +785,6 @@
       "sentOn": "catalog"
     },
     {
-      "companyName": "키키코드(주)(KeykyCode",
-      "title": "신입 백엔드 개발자 채용",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50040504",
-      "deadlineAt": "2026-11-20T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-01"
-    },
-    {
       "companyName": "포스타입",
       "title": "[신입/경력] 프롬프트 엔지니어",
       "sourceUrl": "https://inthiswork.com/archives/403805",
@@ -815,14 +807,6 @@
       "deadlineAt": "2026-12-01T23:59:00+09:00",
       "applicationStartAt": null,
       "sentOn": "2026-10-07"
-    },
-    {
-      "companyName": "eMoldino",
-      "title": "AI/ML Data Scientist Intern (Full-Time opportunity available)",
-      "sourceUrl": "https://www.superookie.com/jobs/62b2db818b129f347e7927e7",
-      "deadlineAt": "2026-11-21T09:09:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-12"
     },
     {
       "companyName": "아이낸스(주)",
@@ -865,68 +849,12 @@
       "sentOn": "2026-10-14"
     },
     {
-      "companyName": "딜로이트 안진회계법인",
-      "title": "경영지원부문 IT AI 엔지니어 채용",
-      "sourceUrl": "https://linkareer.com/activity/358210",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-21"
-    },
-    {
-      "companyName": "(주)에이큐넷",
-      "title": "[AQNET] AI·AdTech 프로덕트 엔지니어 채용 (신입/경력)",
-      "sourceUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55344542",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-23"
-    },
-    {
-      "companyName": "(주)교림소프트",
-      "title": "기업부설연구소 개발자(신입)를 모십니다.",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50203374",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-26"
-    },
-    {
-      "companyName": "(주)북틀",
-      "title": "(신입-3년) 주니어 프론트 앤드 개발자 채용",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50210544",
-      "deadlineAt": "2026-11-20T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-26"
-    },
-    {
       "companyName": "(주)라이크코퍼레이션",
       "title": "Unity · Web Full Stack 개발자",
       "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55328890&searchword=%EB%9D%BC%EC%9D%B4%ED%81%AC&t_category=search&t_content=connect_recruit",
       "deadlineAt": "2026-12-18T23:59:00+09:00",
       "applicationStartAt": null,
       "sentOn": "2026-10-26"
-    },
-    {
-      "companyName": "(주)디지털스퀘어",
-      "title": "디지털스퀘어 웹(Full stack)개발자 채용 (신입/경력)",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50205855",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-27"
-    },
-    {
-      "companyName": "무월소프트",
-      "title": "[무월소프트] AI 버튜버 시스템·웹 풀스택 개발자 (신입·경력)",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50225356",
-      "deadlineAt": "2026-11-21T23:00:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-27"
-    },
-    {
-      "companyName": "(주)텍크마린",
-      "title": "선박용 응용 소프트웨어 개발자 신입/경력",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50219118",
-      "deadlineAt": "2026-11-21T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-10-27"
     },
     {
       "companyName": "(주)아이엘케이코리아",
@@ -937,56 +865,12 @@
       "sentOn": "2026-10-28"
     },
     {
-      "companyName": "한양사이버대학교",
-      "title": "한양사이버대학교 계약직원 채용 공고(정보인프라혁신팀)",
-      "sourceUrl": "https://jlab.incruit.com/jobs/2611040000265",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-06",
-      "itRole": "정보시스템 운영 지원"
-    },
-    {
-      "companyName": "다날",
-      "title": "AI 개발자 (경력 무관)",
-      "sourceUrl": "https://inthiswork.com/archives/416266",
-      "deadlineAt": "2026-11-22T23:00:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-09"
-    },
-    {
-      "companyName": "지방공기업평가원",
-      "title": "2026년 하반기 일반직 신규직원 채용",
-      "sourceUrl": "https://jlab.incruit.com/jobs/2611050000888",
-      "deadlineAt": "2026-11-20T18:00:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-10",
-      "itRole": "정보기술(IT)"
-    },
-    {
-      "companyName": "제너시스BBQ",
-      "title": "2026년 신입 및 경력사원 그룹 공채 - AI, IT개발",
-      "sourceUrl": "https://linkareer.com/activity/363053",
-      "deadlineAt": "2026-11-22T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-10",
-      "itRole": "AI, IT개발"
-    },
-    {
       "companyName": "다우데이타",
       "title": "[신입] IT 상황실 운영(관제) 채용",
       "sourceUrl": "https://inthiswork.com/archives/417919",
       "deadlineAt": "2026-11-27T23:59:00+09:00",
       "applicationStartAt": null,
       "sentOn": "2026-11-10"
-    },
-    {
-      "companyName": "삼성메디슨",
-      "title": "2026년 하반기 3급 신입사원 채용 - SW개발",
-      "sourceUrl": "https://jasoseol.com/recruit/107152",
-      "deadlineAt": "2026-11-19T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-11",
-      "itRole": "SW개발"
     },
     {
       "companyName": "카카오뱅크",
@@ -1029,15 +913,6 @@
       "deadlineAt": "2026-12-11T23:59:00+09:00",
       "applicationStartAt": null,
       "sentOn": "2026-11-13"
-    },
-    {
-      "companyName": "KLA",
-      "title": "2026년 11월 신입 정규직 채용 - Algorithm Engineer",
-      "sourceUrl": "https://linkareer.com/activity/364103",
-      "deadlineAt": "2026-11-22T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-16",
-      "itRole": "Algorithm Engineer"
     },
     {
       "companyName": "(주)펄어비스",
