@@ -1,0 +1,102 @@
+{
+  "kind": "collector",
+  "slot": 1,
+  "date": "2026-12-01-A2",
+  "receivedAt": "2026-11-30T23:47:25.208Z",
+  "jobs": [
+    {
+      "companyName": "(주)디지털조이",
+      "title": "금융 AI·모바일 솔루션 개발 신입 개발자 채용 (AI / 모바일 / 백엔드)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50448220",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)세퍼드",
+      "title": "Java 백엔드 개발 및 시스템 운영 담당자 채용(신입/경력)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50442471",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "새한제이소프트(주)",
+      "title": "신입 (인턴) 자바 프로그래머 모집",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50453225",
+      "deadlineAt": "2026-12-02T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "영성미디어(주)",
+      "title": "DW,JAVA,분석설계,웹개발,아키텍쳐,프로그래머/SI,SM,PM,PL/",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450235",
+      "deadlineAt": "2027-01-29T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "java,분석설계,DW,PM,AI,아키텍쳐"
+    },
+    {
+      "companyName": "(주)세일코리아넷",
+      "title": "[정규직] 응용프로그램 개발 (신입/경력) (파워빌더 개발) 모집",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411932",
+      "deadlineAt": "2027-01-22T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)퓨텍소프트",
+      "title": "[정규직/세종시근무] Java 개발자 모집/신입",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456477",
+      "deadlineAt": "2026-12-30T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "네이버클라우드",
+      "title": "[NAVER Cloud] 음성 AI 기술 연구 (체험형 인턴) 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584741",
+      "deadlineAt": "2026-12-09T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "한국상하수도협회",
+      "title": "2026년 제3차 신규직원(정규직) 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584703",
+      "deadlineAt": "2026-12-15T12:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "기술직(상하수도 AI 전문가)"
+    },
+    {
+      "companyName": "스캐터랩",
+      "title": "[12월 집중채용] zeta Product Engineer 인턴",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584739",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 공개 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583578",
+      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "AI"
+    }
+  ],
+  "rejected": []
+}
