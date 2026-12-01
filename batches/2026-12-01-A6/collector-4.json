@@ -1,0 +1,28 @@
+{
+  "kind": "collector",
+  "slot": 4,
+  "date": "2026-12-01-A6",
+  "receivedAt": "2026-12-01T13:29:43.999Z",
+  "jobs": [
+    {
+      "companyName": "주식회사 메이아이",
+      "title": "머신러닝 엔지니어 (ML Engineer)",
+      "sourceName": "RocketPunch",
+      "sourceUrl": "https://www.rocketpunch.com/jobs/159729",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "서울우유협동조합",
+      "title": "2027년 서울우유 대졸 신입직원 모집",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://jlab.incruit.com/jobs/2611250002888",
+      "deadlineAt": "2026-12-07T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT"
+    }
+  ],
+  "rejected": []
+}
