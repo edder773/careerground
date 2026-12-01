@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-01-A6"
   ],
-  "generatedAt": "2026-12-01T13:28:51.011Z",
-  "collectorCount": 3,
+  "generatedAt": "2026-12-01T13:30:01.536Z",
+  "collectorCount": 4,
   "skipped": {
     "notAlertable": 18,
     "restricted": 0,
@@ -67,6 +67,16 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
       "itRole": "신입 공장자동화(S/W 개발), Application 개발, Infrastructure(서버/스토리지), Infrastructure(IT운영 지"
+    },
+    {
+      "companyName": "서울우유협동조합",
+      "title": "2027년 서울우유 대졸 신입직원 모집",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://jlab.incruit.com/jobs/2611250002888",
+      "deadlineAt": "2026-12-07T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT"
     },
     {
       "companyName": "문토",
@@ -280,6 +290,15 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
       "itRole": "Problem Solver (Engineering Focused) 인턴"
+    },
+    {
+      "companyName": "주식회사 메이아이",
+      "title": "머신러닝 엔지니어 (ML Engineer)",
+      "sourceName": "RocketPunch",
+      "sourceUrl": "https://www.rocketpunch.com/jobs/159729",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
     },
     {
       "companyName": "지스인포넷 주식회사",
