@@ -1,0 +1,64 @@
+{
+  "kind": "collector",
+  "slot": 3,
+  "date": "2026-12-01-A6",
+  "receivedAt": "2026-12-01T13:28:34.933Z",
+  "jobs": [
+    {
+      "companyName": "NAVER Cloud",
+      "title": "음성 AI 기술 연구 (체험형 인턴)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/425548",
+      "deadlineAt": "2026-12-09T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "토스뱅크",
+      "title": "인프라 전직군 집중 채용 - Infrastructure Operations Engineer",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/425913",
+      "deadlineAt": "2026-12-14T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "Infrastructure Operations Engineer"
+    },
+    {
+      "companyName": "블랭크앤오토",
+      "title": "시스템 백엔드 개발자(주니어)",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55679696",
+      "deadlineAt": "2026-12-25T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "블랭크앤오토",
+      "title": "Android developer(신입)",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55679726",
+      "deadlineAt": "2026-12-25T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "건강누리",
+      "title": "웹 개발자 채용[신입]",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55690449",
+      "deadlineAt": "2026-12-26T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "건강누리",
+      "title": "크로스플랫폼 앱 개발자 채용[신입]",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55690434",
+      "deadlineAt": "2026-12-26T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    }
+  ],
+  "rejected": []
+}
