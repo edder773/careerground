@@ -1,0 +1,257 @@
+{
+  "kind": "collector",
+  "slot": 2,
+  "date": "2026-12-01-A6",
+  "receivedAt": "2026-12-01T13:27:28.421Z",
+  "jobs": [
+    {
+      "companyName": "더존비즈온",
+      "title": "ERP컨설턴트 정규직, 계약직",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b0e51e69e9fa237f01540d2",
+      "deadlineAt": "2026-12-10T23:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "ERP 컨설턴트(신입)"
+    },
+    {
+      "companyName": "캐논코리아",
+      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b0e1e383a95b410814351e2",
+      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
+    },
+    {
+      "companyName": "노타",
+      "title": "[Infra] Admin Assistant (전환형)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b07edb733696c72cb7afcf2",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "모두닥",
+      "title": "[채용전환형/월 500만원] 직군별 인턴 채용",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b07bfa5ad26df645b3ffb52",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "Problem Solver (Engineering Focused) 인턴"
+    },
+    {
+      "companyName": "앰코테크놀로지코리아",
+      "title": "2027년 상반기 대졸 (신입/경력) 공채",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b0770791895a973cb4b4a42",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "신입 공장자동화(S/W 개발), Application 개발, Infrastructure(서버/스토리지), Infrastructure(IT운영 지"
+    },
+    {
+      "companyName": "카카오모빌리티",
+      "title": "[Assistant] DeepAI팀 인턴십 프로그램",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b06a002415dde0533189e92",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "더파운더즈",
+      "title": "[ANUA] BI PM 채용전환형 인턴",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b069a806ac7b548f35e65c2",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "키컴",
+      "title": "더존ICT그룹(키컴) IT솔루션 유지관리 엔지니어 채용(신입/경력)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b03ff47a8e5526ca7526f24",
+      "deadlineAt": "2026-12-08T23:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "바인드",
+      "title": "[애슬러] AI Native Engineer (AX·FDE)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6b03d8b8f99c5b118d440932",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "힐링페이퍼(강남언니)",
+      "title": "[병원 운영 솔루션] 백엔드 개발자 인턴 (체험형)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6affa0094c48dd77f1370362",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "채널코퍼레이션",
+      "title": "[채널톡] Product Manager Assistant (PMA)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6afeb5fcee5da0096203feb2",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "더파운더즈",
+      "title": "[ANUA] BI & Data Engineer 채용전환형 인턴",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6afe4e5be5caba4610143c13",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "토스씨엑스",
+      "title": "IT 운영 담당자 (신입 가능, 계약직)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6ad9c085cc1d107f660c92f2",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "NHN Enterprise",
+      "title": "IDC 운영자 (판교)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/6acf12524604d90f1d3e7502",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "두어스",
+      "title": "[Doers] AX 인턴 (6개월 인턴)",
+      "sourceName": "Superookie",
+      "sourceUrl": "https://www.superookie.com/jobs/69ded5d0ba27fe5e1523eb40",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "주식회사 유호스트",
+      "title": "네트워크/서버 관제, 모니터링 정규직 채용(월 16일 근무/복지포인트/자격증 지원)",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K120142611250005",
+      "deadlineAt": "2026-12-10T00:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "주식회사모두에이아이(MODUAI Co.,Ltd",
+      "title": "펌웨어 및 인공지능 애플리케이션 개발자 모집",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K180312611300014",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "새한제이소프트(주)",
+      "title": "새한제이소프트(주)와 함께할 신입(인턴) JAVA 웹 프로그래머",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun&wantedAuthNo=55704053",
+      "deadlineAt": "2026-12-02T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "지스인포넷 주식회사",
+      "title": "JAVA 초급 개발자 모집",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K120122611270037",
+      "deadlineAt": "2027-01-26T09:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "주식회사 애자일소프트웨어",
+      "title": "응용소프트웨어 개발자 채용",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K170052611180012",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "한국수자원공사",
+      "title": "2026년 하반기 AI 체험형 인턴 채용",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=OEW&infoTypeGroup=tb_workinfoopen&wantedAuthNo=186478",
+      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "AI, 전산"
+    },
+    {
+      "companyName": "주식회사 마바산업",
+      "title": "[현대자동차 협력사 (주)마바산업]서울 임베디드 Android개발자 경력 채용",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K131612611240020",
+      "deadlineAt": "2026-12-24T00:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)에코시스텍",
+      "title": "웹 개발자(JAVA) 신입 모집",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55686287&referNonce=&t_category=domestic&t_content=generic",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)와이디엔에스",
+      "title": "[GRIP] 신입사원 모집 (프론트, 백엔드)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55706416&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)엔에스솔루션",
+      "title": "(주)엔에스솔루션과 함께할 백엔드(React) 개발자를 찾고 있어요",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55706285&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-30T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)에스에이티정보",
+      "title": "연구개발부 AI/ML연구원 모집",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=curation&cns=list&rec_idx=55659296&referNonce=&t_category=m_curation&t_content=generic",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)티오더스테이",
+      "title": "(주)티오더스테이 백엔드개발자 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55620563&referNonce=&t_category=ind_recruit&t_content=generic",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
