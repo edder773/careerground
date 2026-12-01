@@ -1,82 +1,45 @@
 {
-  "date": "2026-12-01-A2",
+  "date": "2026-12-01-A3",
   "batches": [
-    "2026-12-01-A2"
+    "2026-12-01-A3"
   ],
-  "generatedAt": "2026-11-30T23:47:44.697Z",
+  "generatedAt": "2026-12-01T00:24:33.846Z",
   "collectorCount": 1,
   "skipped": {
-    "notAlertable": 3,
+    "notAlertable": 0,
     "restricted": 0,
     "alreadySent": 0,
     "duplicate": 0
   },
   "jobs": [
     {
-      "companyName": "새한제이소프트(주)",
-      "title": "신입 (인턴) 자바 프로그래머 모집",
-      "sourceName": "JobKorea",
-      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50453225",
-      "deadlineAt": "2026-12-02T18:00:00+09:00",
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/367818",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY"
     },
     {
-      "companyName": "한국수자원공사",
-      "title": "2026년 하반기 AI 체험형 인턴 공개 채용",
-      "sourceName": "Catch",
-      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/583578",
-      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "companyName": "서울우유협동조합",
+      "title": "2027년 대졸 신입직원 모집 - IT",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107399",
+      "deadlineAt": "2026-12-07T18:00:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "AI"
+      "itRole": "IT"
     },
     {
-      "companyName": "네이버클라우드",
-      "title": "[NAVER Cloud] 음성 AI 기술 연구 (체험형 인턴) 채용",
-      "sourceName": "Catch",
-      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584741",
-      "deadlineAt": "2026-12-09T18:00:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "한국상하수도협회",
-      "title": "2026년 제3차 신규직원(정규직) 채용",
-      "sourceName": "Catch",
-      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584703",
-      "deadlineAt": "2026-12-15T12:00:00+09:00",
+      "companyName": "하나금융티아이",
+      "title": "2027년 상반기 신입공채 - 차세대 금융 보안 전문가 모집 - 정보보호 컨설팅",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107411",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "기술직(상하수도 AI 전문가)"
-    },
-    {
-      "companyName": "(주)퓨텍소프트",
-      "title": "[정규직/세종시근무] Java 개발자 모집/신입",
-      "sourceName": "JobKorea",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456477",
-      "deadlineAt": "2026-12-30T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "(주)세일코리아넷",
-      "title": "[정규직] 응용프로그램 개발 (신입/경력) (파워빌더 개발) 모집",
-      "sourceName": "JobKorea",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411932",
-      "deadlineAt": "2027-01-22T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "영성미디어(주)",
-      "title": "DW,JAVA,분석설계,웹개발,아키텍쳐,프로그래머/SI,SM,PM,PL/",
-      "sourceName": "JobKorea",
-      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450235",
-      "deadlineAt": "2027-01-29T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE",
-      "itRole": "java,분석설계,DW,PM,AI,아키텍쳐"
+      "itRole": "정보보호 컨설팅"
     }
   ]
 }
