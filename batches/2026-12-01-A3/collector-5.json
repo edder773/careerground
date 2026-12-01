@@ -1,0 +1,38 @@
+{
+  "kind": "collector",
+  "slot": 5,
+  "date": "2026-12-01-A3",
+  "receivedAt": "2026-12-01T00:24:11.964Z",
+  "jobs": [
+    {
+      "companyName": "하나금융티아이",
+      "title": "2027년 상반기 신입공채 - 차세대 금융 보안 전문가 모집 - 정보보호 컨설팅",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107411",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "정보보호 컨설팅"
+    },
+    {
+      "companyName": "서울우유협동조합",
+      "title": "2027년 대졸 신입직원 모집 - IT",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107399",
+      "deadlineAt": "2026-12-07T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT"
+    },
+    {
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] 네이버웹툰 Search Intelligence Engineer",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/367818",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    }
+  ],
+  "rejected": []
+}
