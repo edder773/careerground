@@ -1,0 +1,174 @@
+{
+  "kind": "collector",
+  "slot": 1,
+  "date": "2026-12-01-A6",
+  "receivedAt": "2026-12-01T13:26:01.002Z",
+  "jobs": [
+    {
+      "companyName": "(주)제이시큐어플랫폼",
+      "title": "Java 백엔드 개발자 신입/경력 채용 (판교)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50428880",
+      "deadlineAt": "2026-12-25T23:59:00+09:00",
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "주식회사 데이터스트림즈",
+      "title": "데이터플랫폼 구축·개발 수행(신입/주니어)채용 [정규직 전환형 인턴]",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50406400",
+      "deadlineAt": "2026-12-20T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)디지털조이",
+      "title": "금융 AI·모바일 솔루션 개발 신입 개발자 채용 (AI / 모바일 / 백엔드)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50448220",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)세퍼드",
+      "title": "Java 백엔드 개발 및 시스템 운영 담당자 채용(신입/경력)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50442471",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)토페스",
+      "title": "[별내 기술연구소] Vision AI 개발 리더/신입 개발자 채용",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50444072",
+      "deadlineAt": "2026-12-21T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "카운터포인트리서치",
+      "title": "[인턴] Front-end Engineer (전환형)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/399947",
+      "deadlineAt": "2026-12-12T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "넥스트그라운드",
+      "title": "[인턴] 백엔드 개발자",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/400628",
+      "deadlineAt": "2026-12-11T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "비누랩스",
+      "title": "[인턴][에브리타임] Software Engineer (웹 개발/전환형)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://recruit.wanted.co.kr/wd/398515",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "토스씨엑스",
+      "title": "IT 운영 담당자 (신입 가능, 계약직)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://recruit.wanted.co.kr/wd/394146",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "문토",
+      "title": "[커뮤니티·데이팅] 소프트웨어 엔지니어 (신입~3년 이하)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/399214",
+      "deadlineAt": "2026-12-07T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "문토",
+      "title": "[인턴] 소프트웨어 엔지니어 (전환형)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/399209",
+      "deadlineAt": "2026-12-07T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] Search Intelligence Engineer 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005756&lang=ko",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] AI Researcher 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.webtoonscorp.com/rcrt/view.do?annoId=30005757",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "롯데이노베이트",
+      "title": "2026년 12월 신입사원 채용 일반전형",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.lotte.co.kr/apply/announcement/detail/22001982",
+      "deadlineAt": "2026-12-14T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "Software, 웹서비스 개발, 표준기술 설계/개발"
+    },
+    {
+      "companyName": "캐논코리아",
+      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.lotte.co.kr/apply/announcement/detail/22012966",
+      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT개발운영 / 솔루션개발 / 연구개발(S/W)"
+    },
+    {
+      "companyName": "호텔롯데",
+      "title": "2026년 12월 롯데호텔 신입사원 채용 I'M전형",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.lotte.co.kr/apply/announcement/detail/22010737",
+      "deadlineAt": "2026-12-14T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "DX"
+    },
+    {
+      "companyName": "네이버클라우드",
+      "title": "[NAVER Cloud] 음성 AI 기술 연구 (체험형 인턴) 채용",
+      "sourceName": "Catch",
+      "sourceUrl": "https://recruit.navercloudcorp.com/rcrt/view.do?annoId=30005768&lang=ko",
+      "deadlineAt": "2026-12-09T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "강릉아산병원",
+      "title": "2027년 의료정보개발팀 사무직(전산) 신입직원 채용(정규직)",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.gnah.co.kr/kor/CMS/RecruitMgr/view.do?mCode=MN122&recruit_seq=1384",
+      "deadlineAt": "2026-12-02T10:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
