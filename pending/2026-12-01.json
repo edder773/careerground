@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-01"
   ],
-  "generatedAt": "2026-12-01T13:15:35.468Z",
-  "collectorCount": 1,
+  "generatedAt": "2026-12-01T13:16:29.072Z",
+  "collectorCount": 2,
   "skipped": {
     "notAlertable": 0,
     "restricted": 0,
@@ -36,6 +36,51 @@
       "sourceName": "Inthiswork",
       "sourceUrl": "https://inthiswork.com/archives/425548",
       "deadlineAt": "2026-12-09T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)바른개발연구소",
+      "title": "신입 소프트웨어 개발자 채용(채용절차 확인필)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55682424&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)에디톨로지",
+      "title": "AI코딩·프론트엔드 신입 / 백엔드·풀스택 경력 개발자",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55603983&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "주식회사 애드스퀘어",
+      "title": "풀스택 개발자 채용 (신입/경력 · AI 실무 교육 지원)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55615207&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-19T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "주식회사 트리버스시스템(Tribus System Co., Ltd.)",
+      "title": "[오산 연구소] 반도체 장비 제어 SW 개발 신입(C++/C#,장비 GUI)",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K180622611250009",
+      "deadlineAt": "2027-01-01T00:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "지스인포넷 주식회사",
+      "title": "JAVA 초급 개발자 모집",
+      "sourceName": "Work24",
+      "sourceUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=K120122611270037",
+      "deadlineAt": "2027-01-26T09:00:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY"
     }
