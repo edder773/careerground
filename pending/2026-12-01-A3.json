@@ -3,7 +3,7 @@
   "batches": [
     "2026-12-01-A3"
   ],
-  "generatedAt": "2026-12-01T00:24:33.846Z",
+  "generatedAt": "2026-12-01T02:25:28.387Z",
   "collectorCount": 1,
   "skipped": {
     "notAlertable": 0,
@@ -33,6 +33,16 @@
     },
     {
       "companyName": "하나금융티아이",
+      "title": "2027년 상반기 신입공채 - 차세대 금융 보안 전문가 모집 - 정보보호 시스템 운영",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107411",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "정보보호 시스템 운영"
+    },
+    {
+      "companyName": "하나금융티아이",
       "title": "2027년 상반기 신입공채 - 차세대 금융 보안 전문가 모집 - 정보보호 컨설팅",
       "sourceName": "Jasoseol",
       "sourceUrl": "https://secure.jasoseol.com/recruit/107411",
@@ -40,6 +50,16 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
       "itRole": "정보보호 컨설팅"
+    },
+    {
+      "companyName": "하나금융티아이",
+      "title": "2027년 상반기 신입공채 - 차세대 금융 보안 전문가 모집 - 통합 보안관제",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107411",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "통합 보안관제"
     }
   ]
 }
