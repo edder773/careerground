@@ -98,6 +98,34 @@ const sourceNameFromUrl = (url) =>
 
 export const jobKey = (job) => job.sourceUrl;
 
+// Some campaign pages list independently recruited jobs under a single URL.
+// Preserve those only when each title explicitly ends with its own single IT
+// role after the same campaign title. Ambiguous/umbrella listings keep the
+// existing conservative URL-level deduplication behavior.
+const explicitCampaignRole = (job) => {
+  const role = text(job.itRole).toLowerCase();
+  const title = text(job.title).toLowerCase();
+  if (!role || /[,，、;|/·]/u.test(role) || !title.endsWith(role)) return null;
+  const prefix = title.slice(0, -role.length);
+  if (!/\s[-–—:]\s*$/u.test(prefix)) return null;
+  const campaign = prefix.replace(/\s[-–—:]\s*$/u, '').trim();
+  const compactRole = role.replace(/\s+/gu, '');
+  return campaign.length >= 6 && compactRole.length >= 2 ? { campaign, role: compactRole } : null;
+};
+
+export const hasExplicitCampaignRole = (job) => Boolean(explicitCampaignRole(job));
+
+export const hasDistinctSharedUrlRoles = (left, right) => {
+  if (jobKey(left) !== jobKey(right)) return false;
+  if (text(left.companyName).toLowerCase() !== text(right.companyName).toLowerCase()) return false;
+  if (left.deadlineAt !== right.deadlineAt) return false;
+  const a = explicitCampaignRole(left);
+  const b = explicitCampaignRole(right);
+  return Boolean(
+    a && b && a.campaign === b.campaign && !a.role.includes(b.role) && !b.role.includes(a.role),
+  );
+};
+
 export function normalizeJob(raw) {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
     return { error: '공고가 JSON 객체가 아닙니다.' };
@@ -175,15 +203,17 @@ export function parseJobList(body) {
 
   const jobs = [];
   const rejected = [];
-  const seen = new Set();
+  const seen = new Map();
   list.forEach((raw, index) => {
     const result = normalizeJob(raw);
     if (result.error) {
       rejected.push({ index, reason: result.error, title: text(raw?.title) || null });
       return;
     }
-    if (seen.has(jobKey(result.job))) return;
-    seen.add(jobKey(result.job));
+    const key = jobKey(result.job);
+    const previous = seen.get(key) ?? [];
+    if (previous.some((job) => !hasDistinctSharedUrlRoles(job, result.job))) return;
+    seen.set(key, [...previous, result.job]);
     jobs.push(result.job);
   });
   return { jobs, rejected };

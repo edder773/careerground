@@ -3,7 +3,7 @@ import {
   jobCompanyKey,
   jobComparisonCompanyKeys,
 } from '../../deployment/sites/job-dedup.ts';
-import { jobKey } from './job-list.mjs';
+import { hasDistinctSharedUrlRoles, hasExplicitCampaignRole, jobKey } from './job-list.mjs';
 
 // Reviewers ask the same question, so two agreeing reviewers are enough.
 // With fewer reviews available, every available reviewer must agree.
@@ -28,9 +28,23 @@ const VETERANS_HOSPITAL_LABEL =
 export const isRestricted = (job) =>
   RESTRICTED_ELIGIBILITY.test(job.title.replace(VETERANS_HOSPITAL_LABEL, ''));
 
+// Explicit role-specific campaign objects must be reviewed as that role, even
+// when the reviewer submits a different board's URL for the same campaign.
+const reviewRoleCompatible = (left, right) => {
+  if (!hasExplicitCampaignRole(left) && !hasExplicitCampaignRole(right)) return true;
+  return (
+    left.companyName === right.companyName &&
+    left.title === right.title &&
+    left.itRole === right.itRole
+  );
+};
+
 // Same URL, or the same posting mirrored on another job board.
 const samePosting = (left, right, forReview = false) => {
-  if (jobKey(left) === jobKey(right)) return true;
+  if (forReview && !reviewRoleCompatible(left, right)) return false;
+  if (jobKey(left) === jobKey(right)) {
+    return !hasDistinctSharedUrlRoles(left, right);
+  }
   const reason = duplicateJobReason(left, right);
   // A campaign delivery can cover its teams, but review of the umbrella
   // must not approve a team object that reviewers did not actually pass.
@@ -70,7 +84,7 @@ const listedUnderParent = (left, right) =>
   (namesHiringCompany(left, right) || namesHiringCompany(right, left));
 
 class JobIndex {
-  #keys = new Set();
+  #byUrl = new Map();
   #byCompany = new Map();
   #all = [];
   #forReview;
@@ -81,7 +95,8 @@ class JobIndex {
   }
 
   add(job) {
-    this.#keys.add(jobKey(job));
+    const key = jobKey(job);
+    this.#byUrl.set(key, [...(this.#byUrl.get(key) ?? []), job]);
     this.#all.push(job);
     for (const company of jobComparisonCompanyKeys(job)) {
       this.#byCompany.set(company, [...(this.#byCompany.get(company) ?? []), job]);
@@ -89,11 +104,21 @@ class JobIndex {
   }
 
   has(job) {
-    if (this.#keys.has(jobKey(job))) return true;
+    if (
+      (this.#byUrl.get(jobKey(job)) ?? []).some(
+        (other) =>
+          (!this.#forReview && other.sentOn === 'catalog') ||
+          samePosting(job, other, this.#forReview),
+      )
+    )
+      return true;
     const sameCompany = this.#byCompany.get(jobCompanyKey(job.companyName)) ?? [];
     return (
       sameCompany.some((other) => samePosting(job, other, this.#forReview)) ||
-      this.#all.some((other) => listedUnderParent(job, other))
+      this.#all.some(
+        (other) =>
+          listedUnderParent(job, other) && (!this.#forReview || reviewRoleCompatible(job, other)),
+      )
     );
   }
 }

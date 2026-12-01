@@ -97,7 +97,10 @@ export const ledgerEntry = (job, sentOn) => ({
 // While the old CareerGround digest is still live, its catalog is the record of
 // what has already reached Slack. Merge it so the new path never repeats a job.
 export function mergeCatalogBaseline(ledger, catalogJobs) {
-  const known = new Set(ledger.sentJobs.map(jobKey));
+  // The legacy catalog is a URL-level sent baseline and may already have
+  // collapsed different roles. Keep an umbrella entry for each catalog URL;
+  // a newer role-specific ledger entry alone is not sufficient evidence.
+  const known = new Set(ledger.sentJobs.filter((job) => !job.itRole).map(jobKey));
   let added = 0;
   for (const job of catalogJobs) {
     let sourceUrl;
@@ -109,7 +112,9 @@ export function mergeCatalogBaseline(ledger, catalogJobs) {
     const companyName = String(job.company?.name ?? job.companyName ?? '').trim();
     if (!companyName || !job.title || known.has(sourceUrl)) continue;
     known.add(sourceUrl);
-    ledger.sentJobs.push(ledgerEntry({ ...job, companyName, sourceUrl }, 'catalog'));
+    ledger.sentJobs.push(
+      ledgerEntry({ ...job, companyName, sourceUrl, itRole: undefined }, 'catalog'),
+    );
     added += 1;
   }
   return added;
