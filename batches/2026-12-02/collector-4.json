@@ -2,7 +2,7 @@
   "kind": "collector",
   "slot": 4,
   "date": "2026-12-02",
-  "receivedAt": "2026-12-02T11:44:29.105Z",
+  "receivedAt": "2026-12-02T12:10:46.790Z",
   "jobs": [
     {
       "companyName": "한국수자원공사",
@@ -22,7 +22,7 @@
       "deadlineAt": "2026-12-14T18:00:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Sof"
+      "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Software(지주IS팀), 웹서비스 개발(SI 2팀), 표준기술 설계/개발(SI기술팀)"
     }
   ],
   "rejected": []
