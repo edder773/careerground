@@ -146,6 +146,33 @@ const union = () =>
   });
 
 describe('multiple independently approved batches', () => {
+  it('tests the target morning output when a posting expires overnight', async () => {
+    const expired = { ...olderOnly, deadlineAt: '2026-10-06T23:59:00+09:00' };
+    seed(OLD, [expired, sharedOld], [expired, sharedOld]);
+    unlinkSync(join(testDir, 'combined-results', '2026-10-06.json'));
+    unlinkSync(join(testDir, 'combined-releases', '2026-10-06.json'));
+    const testEnv = {
+      ...env,
+      JOB_ALERT_DESTINATION: 'test',
+      JOB_ALERT_COMBINED_TEST: 'true',
+      JOB_ALERT_COMBINED_TARGET_DATE: '2026-10-07',
+      JOB_ALERT_BATCH_DATES: `${OLD},${NEW}`,
+      SLACK_TEST_WEBHOOK_URL: HOOK,
+      GITHUB_RUN_ID: 'combined-test-run',
+    };
+    const now = new Date('2026-10-06T22:00:00+09:00');
+    const result = await dispatchAlert({
+      env: testEnv,
+      now,
+      fetchImpl: async (_url, init = {}) =>
+        init.method === 'POST'
+          ? new globalThis.Response('ok')
+          : new globalThis.Response('not found', { status: 404 }),
+    });
+    expect(result.core.jobs.map((item) => item.sourceUrl)).not.toContain(expired.sourceUrl);
+    const { approveCombinedTest } = await import('./dispatch.mjs');
+    expect(approveCombinedTest({ env: testEnv, now })).toMatchObject({ status: 'READY' });
+  });
   it('tests and separately approves the exact combined manifest without changing the production ledger', async () => {
     unlinkSync(join(testDir, 'combined-results', '2026-10-06.json'));
     unlinkSync(join(testDir, 'combined-releases', '2026-10-06.json'));
