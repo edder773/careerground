@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-02"
   ],
-  "generatedAt": "2026-12-02T12:20:15.934Z",
-  "collectorCount": 3,
+  "generatedAt": "2026-12-02T12:22:07.428Z",
+  "collectorCount": 4,
   "skipped": {
     "notAlertable": 0,
     "restricted": 0,
@@ -68,6 +68,24 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
       "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
+    },
+    {
+      "companyName": "(주)맥사이언스",
+      "title": "(주)맥사이언스 소프트웨어 개발자 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55730316",
+      "deadlineAt": "2026-12-21T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)씨앤지마이크로웨이브",
+      "title": "S/W 소프트웨어 개발(신입)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55714706",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
     }
   ]
 }
