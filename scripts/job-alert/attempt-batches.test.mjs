@@ -233,7 +233,7 @@ describe('same-day recovery attempt isolation', () => {
   it('keeps force from bypassing the holiday and unavailable-calendar guards for attempts', async () => {
     for (const [now, reason] of [
       ['2026-10-09T21:00:00+09:00', 'public-holiday'],
-      ['2027-01-08T21:00:00+09:00', 'holiday-calendar-unavailable'],
+      ['2028-01-07T21:00:00+09:00', 'holiday-calendar-unavailable'],
     ]) {
       const batch = `${now.slice(0, 10)}-A2`;
       seed(batch);
