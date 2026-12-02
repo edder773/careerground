@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-02"
   ],
-  "generatedAt": "2026-12-02T12:11:04.782Z",
-  "collectorCount": 2,
+  "generatedAt": "2026-12-02T12:20:15.934Z",
+  "collectorCount": 3,
   "skipped": {
     "notAlertable": 0,
     "restricted": 0,
@@ -58,6 +58,16 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
       "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Software(지주IS팀), 웹서비스 개발(SI 2팀), 표준기술 설계/개발(SI기술팀)"
+    },
+    {
+      "companyName": "캐논코리아",
+      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107454",
+      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
     }
   ]
 }
