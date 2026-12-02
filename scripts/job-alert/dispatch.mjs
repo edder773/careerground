@@ -478,8 +478,11 @@ export async function dispatchAlert({
       parseBatchId(env.JOB_ALERT_BATCH_DATE).date >= today)
   )
     throw new Error('운영 발송은 이전 날짜에 수집·검증한 배치만 사용합니다.');
-  if (destination === 'production' && sourceLedger.deliveries[today]?.mode === 'live')
-    return skip('already-sent');
+  const existingDelivery = sourceLedger.deliveries[today];
+  if (destination === 'production' && existingDelivery?.mode === 'live') {
+    if (existingDelivery.status === 'SENT') return skip('already-sent');
+    throw new Error('delivery-uncertain: 운영 Slack 수신을 직접 확인해야 합니다.');
+  }
   const dates = openBatchDates(sourceDir, sourceLedger, now);
   const hasCombinedIntent =
     destination === 'production' &&

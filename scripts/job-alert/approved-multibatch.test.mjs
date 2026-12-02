@@ -325,7 +325,7 @@ describe('multiple independently approved batches', () => {
         '2026-10-06': { mode: 'live', status: 'CLAIMED', batches: [OLD, NEW], runId: 'prior-run' },
       },
     });
-    expect((await dispatch()).status).toBe('skipped');
+    await expect(dispatch()).rejects.toThrow('delivery-uncertain');
     expect(posts).toHaveLength(0);
   });
   it('rejects a combined approval when its source ledger changes', async () => {
@@ -368,7 +368,7 @@ describe('multiple independently approved batches', () => {
       status: 'UNCERTAIN',
       batches: [OLD, NEW],
     });
-    expect((await dispatch()).status).toBe('skipped');
+    await expect(dispatch()).rejects.toThrow('delivery-uncertain');
     expect(posts).toHaveLength(1);
   });
   it('allows only one sender to continue after competing conditional claims', async () => {
