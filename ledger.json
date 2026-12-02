@@ -873,14 +873,6 @@
       "sentOn": "2026-11-10"
     },
     {
-      "companyName": "카카오뱅크",
-      "title": "DevOps 엔지니어 (채용연계형 인턴)",
-      "sourceUrl": "https://inthiswork.com/archives/417877",
-      "deadlineAt": "2026-11-25T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-11"
-    },
-    {
       "companyName": "(주)에이스피지",
       "title": "27년 상반기 신입사원 정규직 채용 - (자바 프로그래머)",
       "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50331128",
@@ -1846,6 +1838,20 @@
         "2026-11-25"
       ],
       "status": "SENT"
+    },
+    "2026-12-03": {
+      "mode": "live",
+      "trigger": "manual",
+      "at": "2026-12-02T23:00:01.539Z",
+      "jobCount": 25,
+      "heldCount": 0,
+      "reviewCount": 3,
+      "batches": [
+        "2026-12-01-A6",
+        "2026-12-02"
+      ],
+      "status": "CLAIMED",
+      "runId": "46988901151"
     }
   }
 }
