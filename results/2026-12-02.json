@@ -1,0 +1,17 @@
+{
+  "mode": "live",
+  "trigger": "manual",
+  "at": "2026-12-02T13:06:03.161Z",
+  "jobCount": 9,
+  "heldCount": 0,
+  "reviewCount": 3,
+  "batches": [
+    "2026-12-02"
+  ],
+  "status": "SENT",
+  "destination": "test",
+  "batchDate": "2026-12-02",
+  "fingerprint": "0f0fb4f55c046964425c8fc41d6ef82dc221823dd9ff1db7c308332dda27978b",
+  "codeSha": "e75e3a17d75ded8ecc058e0260043b0a9f385262",
+  "runId": "46887857717"
+}
