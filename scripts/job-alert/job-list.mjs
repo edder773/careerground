@@ -8,7 +8,6 @@ import { inspectDiscoveryEnums } from '../jobs-v5/canonical-policy.mjs';
 export const SUBMISSION_SLOTS = Object.freeze({ collector: 5, reviewer: 3 });
 export const CAREER_SCOPES = Object.freeze(['NEW_GRAD_ONLY', 'NEW_GRAD_ELIGIBLE', 'UNCLASSIFIED']);
 
-const IT_ROLE_MAX_LENGTH = 80;
 const TITLE_PATTERN =
   /^\s*\[JOB-ALERT\]\s*\[(\d{4}-\d{2}-\d{2}(?:-A\d+)?)\]\s*\[(collector|reviewer)-(\d+)\]\s*$/iu;
 const SEND_TITLE_PATTERN = /^\s*\[JOB-ALERT\]\s*\[(\d{4}-\d{2}-\d{2}(?:-A\d+)?)\]\s*\[send\]\s*$/iu;
@@ -147,7 +146,7 @@ export function normalizeJob(raw) {
   const start = raw.applicationStartAt ? normalizeDeadline(raw.applicationStartAt) : {};
   // A recruitment that hires many roles names its IT roles here, because its
   // title alone ("2026 신입사원 공개채용") does not say it is an IT posting.
-  const itRole = text(raw.itRole).slice(0, IT_ROLE_MAX_LENGTH);
+  const itRole = text(raw.itRole);
 
   return {
     job: {
