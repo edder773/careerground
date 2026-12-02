@@ -1,0 +1,19 @@
+{
+  "kind": "collector",
+  "slot": 5,
+  "date": "2026-12-02",
+  "receivedAt": "2026-12-02T12:20:00.502Z",
+  "jobs": [
+    {
+      "companyName": "캐논코리아",
+      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107454",
+      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
+    }
+  ],
+  "rejected": []
+}
