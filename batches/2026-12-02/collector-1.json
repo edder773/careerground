@@ -1,0 +1,36 @@
+{
+  "kind": "collector",
+  "slot": 1,
+  "date": "2026-12-02",
+  "receivedAt": "2026-12-02T12:44:42.239Z",
+  "jobs": [
+    {
+      "companyName": "(주)지구소프트",
+      "title": "Java 웹 개발자 신입/경력직 채용",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50466068?sc=640",
+      "deadlineAt": "2027-01-01T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "넥스트그라운드",
+      "title": "[인턴] 프론트엔드 개발자",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/400624",
+      "deadlineAt": "2026-12-11T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "카운터포인트리서치",
+      "title": "[인턴] Front-end Engineer (전환형)",
+      "sourceName": "Wanted",
+      "sourceUrl": "https://www.wanted.co.kr/wd/399947",
+      "deadlineAt": "2026-12-12T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
