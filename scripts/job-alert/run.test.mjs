@@ -302,7 +302,7 @@ describe('job alert send decision', () => {
   it('does not send when the holiday calendar is unavailable', () => {
     const decision = sendDecision({
       trigger: 'schedule',
-      now: new Date('2027-01-04T23:50:00Z'),
+      now: new Date('2028-01-04T23:50:00Z'),
       ledger: emptyLedger,
     });
     expect(decision.send).toBe(false);
