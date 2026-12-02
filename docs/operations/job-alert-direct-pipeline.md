@@ -103,6 +103,24 @@ gh workflow run job-alert.yml -R edder773/careerground --ref main \
 
 `UNCERTAIN`은 Slack이 받았을 수도 있는 상태다. 자동 재발송과 승인을 막는다. Slack 실제 수신과 Actions 로그를 먼저 확인하고, 오지 않은 것이 확인된 경우 해당 테스트 또는 운영 원장 기록을 수동 복구한다. 명확한 HTTP 오류는 성공으로 기록하지 않아 수정 후 재시도할 수 있다.
 
+### 여러 승인 배치의 한 번 전송
+
+각 배치의 현재 코드 기준 테스트 수신과 개별 `READY` 승인을 먼저 확인한다. 그다음 운영 대상일 08시의 공고를 한 메시지로 테스트한다. 예시 배치 ID와 날짜는 실제 대상에 맞게 바꾼다.
+
+```bash
+gh workflow run job-alert-test.yml -R edder773/careerground --ref main \
+  -f mode=combined-test -f batch_dates=2026-12-01-A6,2026-12-02 \
+  -f target_date=2026-12-03 -f dry_run=false -f force=false
+
+# 실제 테스트 채널의 통합 결과를 확인한 뒤 별도로 승인한다.
+gh workflow run job-alert-test.yml -R edder773/careerground --ref main \
+  -f mode=combined-release -f target_date=2026-12-03
+```
+
+통합 결과와 승인은 test-state의 `combined-results/<운영일>.json` 및 `combined-releases/<운영일>.json`에 저장된다. 운영은 각 배치의 원문·개별 승인과 통합 테스트 지문, 운영 원장을 다시 대조한다. 08시 이후 만료 등으로 공고가 빠질 수 있지만 테스트에 없던 공고가 새로 들어가면 전송을 중단한다. 당일 통합 기록이 불일치하거나 수신이 불확실하면 단일 배치 지정으로도 우회할 수 없다.
+
+운영은 Slack 호출 전에 원격 원장에 `CLAIMED`를 남긴다. 프로세스 중단으로 `CLAIMED`가 남았다면 Slack 실제 수신을 먼저 확인해야 한다. 이는 중복을 막지만 호출 전에 중단된 경우에도 자동 재시도를 막는다. 통합 테스트의 HTTP 오류 역시 수신 여부를 확인하기 전까지 `UNCERTAIN`으로 취급한다.
+
 수집/검증 제출이 빠졌다면 해당 ChatGPT 작업의 Drive 결과·Issue·receive 실행을 확인한다. 이미 저장된 정상 결과로 누락된 제출만 복구하고 오늘 배치의 검증을 다시 수행한다. 운영 채널에서 테스트하거나 확인 전에 `READY`를 만들어 우회하지 않는다.
 
 ## 검증 명령
