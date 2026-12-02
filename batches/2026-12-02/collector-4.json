@@ -1,0 +1,29 @@
+{
+  "kind": "collector",
+  "slot": 4,
+  "date": "2026-12-02",
+  "receivedAt": "2026-12-02T11:44:29.105Z",
+  "jobs": [
+    {
+      "companyName": "한국수자원공사",
+      "title": "한국수자원공사 2026년 하반기 AI체험형 인턴 채용공고",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://lab.incruit.com/jobs/2611190003008",
+      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "AI, 전산"
+    },
+    {
+      "companyName": "롯데정보통신(주)",
+      "title": "2026년 12월 롯데이노베이트 신입사원 채용 일반전형",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://jlab.incruit.com/jobs/2612010004881",
+      "deadlineAt": "2026-12-14T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Sof"
+    }
+  ],
+  "rejected": []
+}
