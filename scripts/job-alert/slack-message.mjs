@@ -1,6 +1,7 @@
 import { URL } from 'node:url';
 
 const MAX_SECTION_LENGTH = 2_800;
+const MAX_BLOCKS = 50;
 
 const escapeSlackText = (value) =>
   String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -45,6 +46,34 @@ const jobText = (job) =>
     ...(job.itRole ? [`  IT 분야: ${escapeSlackText(job.itRole)}`] : []),
     `  마감 ${deadlineLabel(job.deadlineAt)} · ${escapeSlackText(job.sourceName)}`,
   ].join('\n');
+
+// Keep an unusually long role in full while respecting Slack's per-section
+// limit. Split before escaping so neither a Unicode character nor a Slack
+// entity such as &amp; can be broken between sections.
+const jobTextParts = (job) => {
+  const whole = jobText(job);
+  if (whole.length <= MAX_SECTION_LENGTH) return [whole];
+  const heading = `• *${slackUrl(job.sourceUrl, `${job.companyName} — ${job.title}`)}*`;
+  const deadline = `  마감 ${deadlineLabel(job.deadlineAt)} · ${escapeSlackText(job.sourceName)}`;
+  if (heading.length > MAX_SECTION_LENGTH || deadline.length > MAX_SECTION_LENGTH) {
+    throw new Error('Slack 섹션 길이 제한을 초과한 공고 제목 또는 출처입니다.');
+  }
+  const parts = [heading];
+  if (job.itRole) {
+    let chunk = '  IT 분야: ';
+    for (const character of String(job.itRole)) {
+      const escaped = escapeSlackText(character);
+      if (chunk.length + escaped.length > MAX_SECTION_LENGTH) {
+        parts.push(chunk);
+        chunk = '  ';
+      }
+      chunk += escaped;
+    }
+    parts.push(chunk);
+  }
+  parts.push(deadline);
+  return parts;
+};
 
 const packSectionText = (entries) => {
   const sections = [];
@@ -97,7 +126,7 @@ export function buildAlertMessage({
     if (jobs.length > 0) {
       blocks.push(
         context('직전 알림 이후 새로 확인된 마감일 확정 공고입니다.'),
-        ...packSectionText(jobs.map(jobText)).map(section),
+        ...packSectionText(jobs.flatMap(jobTextParts)).map(section),
       );
     }
     if (showEmptyJobs && jobs.length === 0 && heldCount === 0) {
@@ -125,5 +154,8 @@ export function buildAlertMessage({
       ],
     },
   );
+  if (blocks.length > MAX_BLOCKS) {
+    throw new Error('Slack 블록 수 제한을 초과하여 알림을 전송할 수 없습니다.');
+  }
   return { text: `${dateLabel} 기준 CareerGround 새 알림`, blocks };
 }
