@@ -1,0 +1,75 @@
+{
+  "kind": "reviewer",
+  "slot": 3,
+  "date": "2026-12-02",
+  "receivedAt": "2026-12-02T13:04:54.134Z",
+  "jobs": [
+    {
+      "companyName": "한국수자원공사",
+      "title": "한국수자원공사 2026년 하반기 AI체험형 인턴 채용공고",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://lab.incruit.com/jobs/2611190003008",
+      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "AI, 전산"
+    },
+    {
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] AI Researcher",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/424227",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "네이버웹툰",
+      "title": "[2027 상반기 채용연계형 인턴십] Search Intelligence Engineer",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/424224",
+      "deadlineAt": "2026-12-06T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "NAVER Cloud",
+      "title": "음성 AI 기술 연구 (체험형 인턴)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/425548",
+      "deadlineAt": "2026-12-09T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "롯데정보통신(주)",
+      "title": "2026년 12월 롯데이노베이트 신입사원 채용 일반전형",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://jlab.incruit.com/jobs/2612010004881",
+      "deadlineAt": "2026-12-14T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Software(지주IS팀), 웹서비스 개발(SI 2팀), 표준기술 설계/개발(SI기술팀)"
+    },
+    {
+      "companyName": "캐논코리아",
+      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://secure.jasoseol.com/recruit/107454",
+      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
+    },
+    {
+      "companyName": "(주)씨앤지마이크로웨이브",
+      "title": "S/W 소프트웨어 개발(신입)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55714706",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    }
+  ],
+  "rejected": []
+}
