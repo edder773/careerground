@@ -36,7 +36,14 @@ save() {
     sleep "$attempt"
     git fetch --quiet --depth=1 origin "$BRANCH"
     git reset --quiet --hard FETCH_HEAD
-    git cherry-pick "$commit" >/dev/null
+    if ! git cherry-pick "$commit" >/dev/null; then
+      # The workflow always performs a final save. Do not leave conflict
+      # markers for that step to publish as ledger JSON.
+      git cherry-pick --abort >/dev/null 2>&1 || true
+      git reset --quiet --hard FETCH_HEAD
+      echo "Conflicting alert data update; retained the remote version" >&2
+      return 1
+    fi
   done
   echo "Could not push $BRANCH after 5 attempts" >&2
   exit 1

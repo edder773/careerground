@@ -84,6 +84,12 @@ const canonicalCompanyAliases = new Map<string, string>([
   // Corporate form shown on the Saramin mirror of the same recruiting campaign.
   ['네이버웹툰', 'naver-webtoon'],
   ['네이버웹툰유', 'naver-webtoon'],
+  // Same employer shown in English on mirrors and Korean on its own ATS.
+  ['navercloud', 'naver-cloud'],
+  ['네이버클라우드', 'naver-cloud'],
+  // The same legal employer's former and current recruiting names.
+  ['롯데정보통신', 'lotte-innovate'],
+  ['롯데이노베이트', 'lotte-innovate'],
   // Brand and legal employer shown together on the campaign listings.
   // https://linkareer.com/company-info/67/recruit
   ['당근마켓', '당근'],
@@ -144,6 +150,7 @@ const normalizedTitle = (value: string) =>
   value
     .normalize('NFKC')
     .toLowerCase()
+    .replace(/\bai(?=체험형)/giu, 'ai ')
     .replace(/\boms\b/gu, ' 주문관리시스템 ')
     .replace(/주문\s*관리\s*시스템/gu, '주문관리시스템')
     .replace(/(^|\s)개발본부(?=\s|$)/gu, '$1개발자')

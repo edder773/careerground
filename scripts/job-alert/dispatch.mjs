@@ -1,13 +1,25 @@
 import process from 'node:process';
 import { parseBatchId } from './batch-id.mjs';
 import { createHash } from 'node:crypto';
-import { cpSync, mkdtempSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { cpSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { kstDateKey, kstMinutes } from './job-list.mjs';
-import { sendJobAlert } from './send.mjs';
-import { loadLedger, loadSubmissions, openBatchDates, readJson, writeJson } from './store.mjs';
+import { getKoreanDispatchDecision } from '../slack/korean-business-day.mjs';
+import { loadChallenges, sendDecision, sendJobAlert } from './send.mjs';
+import { buildAlertMessage } from './slack-message.mjs';
+import { buildApprovedUnion, combinedFingerprint } from './approved-union.mjs';
+import {
+  ledgerEntry,
+  loadLedger,
+  loadSubmissions,
+  openBatchDates,
+  readJson,
+  saveLedger,
+  writeJson,
+} from './store.mjs';
 
 const enabled = (value) => ['1', 'true'].includes(String(value ?? '').toLowerCase());
 const dateKey = (value) =>
@@ -59,10 +71,388 @@ const scheduledTestDate = (now) => {
   return kstDateKey(slot);
 };
 const skip = (reason) => ({ status: 'skipped', reason });
+const matchesRelease = (release, batchDate, readiness, codeSha) =>
+  Boolean(
+    release &&
+    release.status === 'READY' &&
+    release.batchDate === batchDate &&
+    codeSha &&
+    release.codeSha === codeSha &&
+    release.fingerprint === readiness.fingerprint,
+  );
+
+const objectKey = (job) =>
+  JSON.stringify([
+    job.companyName,
+    job.title,
+    job.sourceName,
+    job.sourceUrl,
+    job.deadlineAt,
+    job.rolling,
+    job.careerScope,
+    job.itRole ?? null,
+  ]);
+
+function combinedCore({ env, now, sourceLedger }) {
+  const targetDate = String(env.JOB_ALERT_COMBINED_TARGET_DATE || '');
+  const batchDates = String(env.JOB_ALERT_BATCH_DATES || '')
+    .split(',')
+    .map((item) => item.trim())
+    .filter(Boolean);
+  if (
+    !dateKey(targetDate) ||
+    targetDate < kstDateKey(now) ||
+    batchDates.length < 2 ||
+    batchDates.some((batch) => !parseBatchId(batch) || parseBatchId(batch).date >= targetDate)
+  ) {
+    throw new Error('통합 대상 날짜와 서로 다른 이전 배치가 필요합니다.');
+  }
+  const targetTime = new Date(`${targetDate}T08:00:00+09:00`);
+  const targetDecision = getKoreanDispatchDecision(targetTime);
+  if (!targetDecision.shouldSend)
+    throw new Error(`운영 대상일이 영업일이 아닙니다: ${targetDecision.reason}`);
+  const open = openBatchDates(env.JOB_ALERT_DATA_DIR, sourceLedger, now);
+  if (batchDates.some((date) => !open.includes(date)))
+    throw new Error('열려 있는 승인 배치만 통합할 수 있습니다.');
+  const union = buildApprovedUnion({
+    dataDir: env.JOB_ALERT_DATA_DIR,
+    testDir: env.JOB_ALERT_TEST_DATA_DIR,
+    ledger: sourceLedger,
+    now: targetTime,
+    codeSha: env.GITHUB_SHA,
+    batchDates,
+    readiness: batchReadiness,
+  });
+  return {
+    version: 1,
+    targetDate,
+    codeSha: env.GITHUB_SHA,
+    batchDates: union.batchDates,
+    batches: union.batches,
+    jobs: union.jobs,
+    ledgerFingerprint: combinedFingerprint(sourceLedger),
+  };
+}
+
+const combinationMatchesCore = ({ env, now, core, sourceLedger }) => {
+  if (
+    !core ||
+    core.version !== 1 ||
+    !dateKey(core.targetDate) ||
+    core.codeSha !== env.GITHUB_SHA ||
+    !Array.isArray(core.batchDates) ||
+    core.batchDates.length < 2 ||
+    !Array.isArray(core.jobs) ||
+    core.ledgerFingerprint !== combinedFingerprint(sourceLedger)
+  )
+    return false;
+  let union;
+  try {
+    const targetTime = new Date(`${core.targetDate}T08:00:00+09:00`);
+    const validationTime = now > targetTime ? now : targetTime;
+    union = buildApprovedUnion({
+      dataDir: env.JOB_ALERT_DATA_DIR,
+      testDir: env.JOB_ALERT_TEST_DATA_DIR,
+      ledger: sourceLedger,
+      now: validationTime,
+      codeSha: env.GITHUB_SHA,
+      batchDates: core.batchDates,
+      readiness: batchReadiness,
+    });
+  } catch {
+    return false;
+  }
+  const tested = new Set(core.jobs.map(objectKey));
+  return (
+    JSON.stringify(union.batchDates) === JSON.stringify(core.batchDates) &&
+    JSON.stringify(union.batches) === JSON.stringify(core.batches) &&
+    union.jobs.every((job) => tested.has(objectKey(job)))
+  );
+};
+
+async function dispatchCombinedTest({ env, now, fetchImpl }) {
+  const live = !enabled(env.JOB_ALERT_DRY_RUN);
+  const day = getKoreanDispatchDecision(now);
+  if (!day.shouldSend) return skip(day.reason);
+  if (!enabled(env.JOB_ALERT_FORCE) && kstMinutes(now) < 7 * 60) return skip('too-early');
+  const sourceLedger = loadLedger(env.JOB_ALERT_DATA_DIR);
+  if (!sourceLedger) throw new Error('운영 공고 기준선 원장이 없습니다.');
+  if (
+    !env.JOB_ALERT_TEST_DATA_DIR ||
+    resolve(env.JOB_ALERT_TEST_DATA_DIR) === resolve(env.JOB_ALERT_DATA_DIR)
+  ) {
+    throw new Error('테스트 원장을 운영 원장과 분리해야 합니다.');
+  }
+  const core = combinedCore({ env, now, sourceLedger });
+  const path = join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-results', `${core.targetDate}.json`);
+  const previous = readJson(path);
+  if (previous?.status === 'UNCERTAIN') throw new Error('통합 테스트 수신 여부가 불확실합니다.');
+  if (previous?.status === 'SENT' && !enabled(env.JOB_ALERT_RETEST)) return skip('already-sent');
+  if (enabled(env.JOB_ALERT_RETEST) && previous?.status !== 'SENT') {
+    throw new Error('기존 통합 테스트 수신이 확인된 경우에만 재시험할 수 있습니다.');
+  }
+  const challenges = await loadChallenges(env, fetchImpl);
+  const message = buildAlertMessage({
+    date: core.targetDate,
+    jobs: core.jobs,
+    challenges,
+    heldCount: 0,
+    showEmptyJobs: true,
+    siteUrl: env.CAREERGROUND_SITE_URL,
+    baeumzipUrl: env.BAEUMZIP_URL,
+  });
+  message.text = `[테스트] ${message.text}`;
+  message.blocks[0].text.text = `[테스트] ${message.blocks[0].text.text}`;
+  message.blocks.splice(1, 0, {
+    type: 'context',
+    elements: [
+      {
+        type: 'mrkdwn',
+        text: `통합 테스트 · 수집 배치 ${core.batchDates.join(', ')} · 운영 원장 미반영`,
+      },
+    ],
+  });
+  if (message.blocks.length > 50)
+    throw new Error('Slack 블록 수 제한을 초과하여 알림을 전송할 수 없습니다.');
+  const fingerprint = combinedFingerprint(core);
+  const base = {
+    mode: live ? 'live' : 'dry-run',
+    destination: 'test',
+    codeSha: env.GITHUB_SHA,
+    runId: env.GITHUB_RUN_ID || null,
+    core,
+    fingerprint,
+  };
+  if (!live) return { status: 'dry-run', core, message };
+  if (!base.runId) throw new Error('통합 테스트 실행 ID가 필요합니다.');
+  const webhook = new globalThis.URL(String(env.SLACK_TEST_WEBHOOK_URL || ''));
+  if (webhook.protocol !== 'https:' || webhook.hostname !== 'hooks.slack.com') {
+    throw new Error('테스트 채널 전용 Slack 공식 Incoming Webhook 주소가 필요합니다.');
+  }
+  let response;
+  try {
+    response = await fetchImpl(webhook, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(message),
+      signal: globalThis.AbortSignal.timeout(15_000),
+    });
+  } catch (error) {
+    writeJson(path, { ...base, status: 'UNCERTAIN' });
+    throw error;
+  }
+  if (!response.ok) {
+    writeJson(path, { ...base, status: 'UNCERTAIN' });
+    throw new Error(`Slack 테스트 전송 오류: HTTP ${response.status}`);
+  }
+  writeJson(path, { ...base, status: 'SENT' });
+  return { status: 'sent', destination: 'test', batchDates: core.batchDates, core, message };
+}
+
+export function approveCombinedTest({ env = process.env, now = new Date() } = {}) {
+  const targetDate = String(env.JOB_ALERT_COMBINED_TARGET_DATE || '');
+  if (!dateKey(targetDate)) throw new Error('통합 승인 대상 날짜가 필요합니다.');
+  const receipt = readJson(
+    join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-results', `${targetDate}.json`),
+  );
+  const sourceLedger = loadLedger(env.JOB_ALERT_DATA_DIR);
+  if (
+    !receipt ||
+    receipt.mode !== 'live' ||
+    receipt.status !== 'SENT' ||
+    receipt.destination !== 'test' ||
+    !receipt.runId ||
+    receipt.codeSha !== env.GITHUB_SHA ||
+    receipt.core?.targetDate !== targetDate ||
+    receipt.fingerprint !== combinedFingerprint(receipt.core) ||
+    !sourceLedger ||
+    !combinationMatchesCore({ env, now, core: receipt.core, sourceLedger })
+  ) {
+    throw new Error('현재 코드와 배치의 정상 통합 테스트 발송 기록이 없습니다.');
+  }
+  const release = {
+    status: 'READY',
+    testRunId: receipt.runId,
+    fingerprint: receipt.fingerprint,
+    core: receipt.core,
+    approvedAt: now.toISOString(),
+  };
+  writeJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-releases', `${targetDate}.json`), release);
+  return release;
+}
+
+function approvedCombination({ env, now, today, sourceDir, sourceLedger, dates }) {
+  const release = readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-releases', `${today}.json`));
+  const receipt = readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-results', `${today}.json`));
+  const core = release?.core;
+  if (
+    !core ||
+    release.status !== 'READY' ||
+    !receipt ||
+    receipt.status !== 'SENT' ||
+    receipt.mode !== 'live' ||
+    receipt.destination !== 'test' ||
+    release.testRunId !== receipt.runId ||
+    !release.testRunId ||
+    release.fingerprint !== combinedFingerprint(core) ||
+    receipt.fingerprint !== release.fingerprint ||
+    JSON.stringify(receipt.core) !== JSON.stringify(core) ||
+    core.version !== 1 ||
+    core.targetDate !== today ||
+    core.codeSha !== env.GITHUB_SHA ||
+    core.ledgerFingerprint !== combinedFingerprint(sourceLedger) ||
+    !Array.isArray(core.batchDates) ||
+    core.batchDates.length < 2 ||
+    core.batchDates.some((batch) => !dates.includes(batch) || parseBatchId(batch).date >= today) ||
+    !Array.isArray(core.jobs)
+  )
+    return null;
+  let union;
+  try {
+    union = buildApprovedUnion({
+      dataDir: sourceDir,
+      testDir: env.JOB_ALERT_TEST_DATA_DIR,
+      ledger: sourceLedger,
+      now,
+      codeSha: env.GITHUB_SHA,
+      batchDates: core.batchDates,
+      readiness: batchReadiness,
+    });
+  } catch {
+    return null;
+  }
+  if (
+    JSON.stringify(union.batchDates) !== JSON.stringify(core.batchDates) ||
+    JSON.stringify(union.batches) !== JSON.stringify(core.batches)
+  )
+    return null;
+  const tested = new Set(core.jobs.map(objectKey));
+  if (union.jobs.some((job) => !tested.has(objectKey(job)))) return null;
+  return union;
+}
+
+async function sendApprovedCombination({
+  env,
+  now,
+  today,
+  sourceDir,
+  sourceLedger,
+  union,
+  live,
+  fetchImpl,
+  persistClaim,
+}) {
+  const decision = sendDecision({
+    trigger: 'manual',
+    now,
+    ledger: sourceLedger,
+    reviewCount: 3,
+    live,
+    force: enabled(env.JOB_ALERT_FORCE),
+  });
+  if (!decision.send) return skip(decision.reason);
+  const final = { jobs: union.jobs, reviewCount: 3, heldCount: 0, quorum: 2, notPassed: 0 };
+  const pending = { date: union.batchDates.at(-1), batches: union.batchDates, jobs: union.jobs };
+  const challenges = await loadChallenges(env, fetchImpl);
+  const message = buildAlertMessage({
+    date: today,
+    jobs: union.jobs,
+    challenges,
+    heldCount: 0,
+    showEmptyJobs: true,
+    siteUrl: env.CAREERGROUND_SITE_URL,
+    baeumzipUrl: env.BAEUMZIP_URL,
+  });
+  message.blocks.splice(1, 0, {
+    type: 'context',
+    elements: [{ type: 'mrkdwn', text: `수집 배치 ${union.batchDates.join(', ')}` }],
+  });
+  if (message.blocks.length > 50)
+    throw new Error('Slack 블록 수 제한을 초과하여 알림을 전송할 수 없습니다.');
+  const delivery = {
+    mode: live ? 'live' : 'dry-run',
+    trigger: 'manual',
+    at: now.toISOString(),
+    jobCount: final.jobs.length,
+    heldCount: 0,
+    reviewCount: 3,
+    batches: union.batchDates,
+  };
+  if (!live) return { destination: 'production', status: 'dry-run', final, pending, message };
+  if (!env.GITHUB_RUN_ID) throw new Error('중복 방지를 위한 운영 실행 ID가 필요합니다.');
+  const webhook = new globalThis.URL(String(env.SLACK_WEBHOOK_URL || ''));
+  if (webhook.protocol !== 'https:' || webhook.hostname !== 'hooks.slack.com') {
+    throw new Error('Slack 공식 Incoming Webhook 주소가 필요합니다.');
+  }
+  sourceLedger.deliveries[today] = {
+    ...delivery,
+    status: 'CLAIMED',
+    runId: env.GITHUB_RUN_ID || null,
+  };
+  await persistClaim(sourceLedger);
+  let response;
+  try {
+    response = await fetchImpl(webhook, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(message),
+      signal: globalThis.AbortSignal.timeout(15_000),
+    });
+  } catch (error) {
+    sourceLedger.deliveries[today] = { ...delivery, status: 'UNCERTAIN' };
+    saveLedger(sourceDir, sourceLedger, now);
+    throw error;
+  }
+  if (!response.ok) {
+    sourceLedger.deliveries[today] = { ...delivery, status: 'UNCERTAIN' };
+    saveLedger(sourceDir, sourceLedger, now);
+    throw new Error(`Slack 전송 오류: HTTP ${response.status}`);
+  }
+  sourceLedger.deliveries[today] = { ...delivery, status: 'SENT' };
+  sourceLedger.sentJobs.push(...union.jobs.map((job) => ledgerEntry(job, today)));
+  saveLedger(sourceDir, sourceLedger, now);
+  return {
+    destination: 'production',
+    status: 'sent',
+    batchDates: union.batchDates,
+    final,
+    pending,
+    message,
+  };
+}
+
+// Called only by the production CLI for a combined message. A successful
+// remote read-back of the claim is required before the first Slack POST.
+export function persistRemoteClaim(env, now, ledger) {
+  const sourceDir = resolve(env.JOB_ALERT_DATA_DIR);
+  saveLedger(sourceDir, ledger, now);
+  const claimEnv = {
+    ...env,
+    JOB_ALERT_DATA_DIR: sourceDir,
+    JOB_ALERT_DATA_BRANCH: 'job-alert-data',
+  };
+  execFileSync(
+    'bash',
+    [resolve('scripts/job-alert/data-branch.sh'), 'save', `claim ${env.GITHUB_RUN_ID || 'manual'}`],
+    { env: claimEnv, stdio: 'pipe' },
+  );
+  execFileSync(
+    'git',
+    ['-C', sourceDir, 'fetch', '--quiet', '--depth=1', 'origin', 'job-alert-data'],
+    { env: claimEnv, stdio: 'pipe' },
+  );
+  const remote = execFileSync('git', ['-C', sourceDir, 'show', 'FETCH_HEAD:ledger.json'], {
+    env: claimEnv,
+    encoding: 'utf8',
+  });
+  const local = readFileSync(join(sourceDir, 'ledger.json'), 'utf8');
+  if (remote !== local) throw new Error('원격 발송 선점 기록 재확인에 실패했습니다.');
+}
 export async function dispatchAlert({
   env = process.env,
   now = new Date(),
   fetchImpl = globalThis.fetch,
+  persistClaim = async (ledger) => saveLedger(env.JOB_ALERT_DATA_DIR, ledger, now),
 } = {}) {
   const destination = env.JOB_ALERT_DESTINATION || 'production';
   if (!['test', 'production'].includes(destination)) throw new Error('알 수 없는 발송 대상입니다.');
@@ -78,18 +468,60 @@ export async function dispatchAlert({
   const sourceDir = env.JOB_ALERT_DATA_DIR;
   const sourceLedger = loadLedger(sourceDir);
   if (!sourceLedger) throw new Error('운영 공고 기준선 원장이 없습니다.');
+  if (destination === 'test' && enabled(env.JOB_ALERT_COMBINED_TEST)) {
+    return dispatchCombinedTest({ env, now, fetchImpl });
+  }
+  if (
+    destination === 'production' &&
+    env.JOB_ALERT_BATCH_DATE &&
+    (!parseBatchId(env.JOB_ALERT_BATCH_DATE) ||
+      parseBatchId(env.JOB_ALERT_BATCH_DATE).date >= today)
+  )
+    throw new Error('운영 발송은 이전 날짜에 수집·검증한 배치만 사용합니다.');
+  if (destination === 'production' && sourceLedger.deliveries[today]?.mode === 'live')
+    return skip('already-sent');
   const dates = openBatchDates(sourceDir, sourceLedger, now);
+  const hasCombinedIntent =
+    destination === 'production' &&
+    Boolean(
+      readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-results', `${today}.json`)) ||
+      readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'combined-releases', `${today}.json`)),
+    );
+  if (hasCombinedIntent && env.JOB_ALERT_BATCH_DATE) return skip('combined-approval-required');
+  if (destination === 'production' && !env.JOB_ALERT_BATCH_DATE) {
+    const union = approvedCombination({ env, now, today, sourceDir, sourceLedger, dates });
+    if (union)
+      return sendApprovedCombination({
+        env,
+        now,
+        today,
+        sourceDir,
+        sourceLedger,
+        union,
+        live,
+        fetchImpl,
+        persistClaim,
+      });
+    // A declared combined run is an atomic intent: falling back to one batch
+    // would silently lose part of that intent when approval becomes stale.
+    if (hasCombinedIntent)
+      throw new Error(
+        'combined-approval-invalid: 통합 테스트 또는 승인과 현재 원본이 일치하지 않습니다.',
+      );
+  }
   const batchDate =
     env.JOB_ALERT_BATCH_DATE ||
     (destination === 'test'
       ? env.GITHUB_EVENT_NAME === 'schedule'
         ? scheduledTestDate(now)
         : today
-      : dates
-          .filter(
-            (batch) => parseBatchId(batch).date < today && batchReadiness(sourceDir, batch).ready,
-          )
-          .at(-1));
+      : dates.find((batch) => {
+          if (parseBatchId(batch).date >= today) return false;
+          const readiness = batchReadiness(sourceDir, batch);
+          if (!readiness.ready) return false;
+          const release = readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'releases', `${batch}.json`));
+          return matchesRelease(release, batch, readiness, env.GITHUB_SHA);
+        }));
   if (!batchDate) return skip('no-reviewed-prior-batch');
   const identity = parseBatchId(batchDate);
   if (
@@ -105,17 +537,34 @@ export async function dispatchAlert({
     );
   if (destination === 'production') {
     const release = readJson(join(env.JOB_ALERT_TEST_DATA_DIR, 'releases', `${batchDate}.json`));
-    if (
-      !release ||
-      release.status !== 'READY' ||
-      release.batchDate !== batchDate ||
-      !env.GITHUB_SHA ||
-      release.codeSha !== env.GITHUB_SHA ||
-      release.fingerprint !== readiness.fingerprint
-    )
+    if (!matchesRelease(release, batchDate, readiness, env.GITHUB_SHA))
       throw new Error('해당 배치와 코드의 테스트·확인 승인 기록이 없습니다.');
     if (sourceLedger.deliveries[today]?.mode === 'live') return skip('already-sent');
     if (!dates.includes(batchDate)) return skip('batch-closed');
+    if (live) {
+      const decision = sendDecision({
+        trigger: 'manual',
+        now,
+        ledger: sourceLedger,
+        reviewCount: 3,
+        live,
+        force: enabled(env.JOB_ALERT_FORCE),
+      });
+      if (!decision.send) return skip(decision.reason);
+      if (!env.GITHUB_RUN_ID) throw new Error('중복 방지를 위한 운영 실행 ID가 필요합니다.');
+      sourceLedger.deliveries[today] = {
+        mode: 'live',
+        status: 'CLAIMED',
+        batches: [batchDate],
+        at: now.toISOString(),
+        runId: env.GITHUB_RUN_ID,
+      };
+      await persistClaim(sourceLedger);
+      // The durable claim remains on the remote until sendJobAlert replaces it.
+      // Remove it only from this in-memory ledger so that the existing send
+      // path can proceed without interpreting our own claim as a prior send.
+      delete sourceLedger.deliveries[today];
+    }
     const result = await sendJobAlert({
       dataDir: sourceDir,
       ledger: sourceLedger,
@@ -240,7 +689,16 @@ export function approveTest({ env = process.env, now = new Date() } = {}) {
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   try {
-    const result = process.env.JOB_ALERT_APPROVE === 'true' ? approveTest() : await dispatchAlert();
+    const now = new Date();
+    const result =
+      process.env.JOB_ALERT_COMBINED_APPROVE === 'true'
+        ? approveCombinedTest({ now })
+        : process.env.JOB_ALERT_APPROVE === 'true'
+          ? approveTest({ now })
+          : await dispatchAlert({
+              now,
+              persistClaim: async (ledger) => persistRemoteClaim(process.env, now, ledger),
+            });
     const summary = {
       status: result.status,
       reason: result.reason ?? null,
