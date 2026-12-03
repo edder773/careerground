@@ -1,0 +1,37 @@
+{
+  "kind": "collector",
+  "slot": 1,
+  "date": "2026-12-03",
+  "receivedAt": "2026-12-03T13:06:01.031Z",
+  "jobs": [
+    {
+      "companyName": "(주)차트연구소",
+      "title": "[안드로이드 네이티브 앱]서울 마곡지구 3년이하 개발자 모집",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50461380?sc=621",
+      "deadlineAt": "2027-01-01T23:59:00+09:00",
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "프로젝트비스타(주)",
+      "title": "소프트웨어 개발자 채용 (신입·경력, AI 활용 역량 우대)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50467247?sc=621",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "디와이",
+      "title": "2026년 DY 하반기 수시채용 (IT, 자금)",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584377",
+      "deadlineAt": "2026-12-10T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "IT"
+    }
+  ],
+  "rejected": []
+}
