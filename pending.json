@@ -3,15 +3,25 @@
   "batches": [
     "2026-12-03"
   ],
-  "generatedAt": "2026-12-03T13:05:31.715Z",
-  "collectorCount": 1,
+  "generatedAt": "2026-12-03T13:06:20.921Z",
+  "collectorCount": 2,
   "skipped": {
-    "notAlertable": 2,
+    "notAlertable": 4,
     "restricted": 0,
     "alreadySent": 0,
     "duplicate": 0
   },
   "jobs": [
+    {
+      "companyName": "디와이",
+      "title": "2026년 DY 하반기 수시채용 (IT, 자금)",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584377",
+      "deadlineAt": "2026-12-10T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "IT"
+    },
     {
       "companyName": "한국문학번역원",
       "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
