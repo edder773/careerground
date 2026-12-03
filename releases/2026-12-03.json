@@ -1,0 +1,10 @@
+{
+  "status": "READY",
+  "batchDate": "2026-12-03",
+  "fingerprint": "7592a039de9d6db264766f2d3f243f92b4a54a87a314b870eec3b99af507f526",
+  "codeSha": "191ad3d761e67445d96766feae0d632da67c11e4",
+  "testRunId": "47116411602",
+  "jobCount": 8,
+  "reviewCount": 3,
+  "approvedAt": "2026-12-03T13:33:29.255Z"
+}
