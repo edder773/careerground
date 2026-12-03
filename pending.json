@@ -1,116 +1,53 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "batches": [
-    "2026-12-02"
+    "2026-12-03"
   ],
-  "generatedAt": "2026-12-02T13:05:10.655Z",
-  "collectorCount": 5,
+  "generatedAt": "2026-12-03T13:05:31.715Z",
+  "collectorCount": 1,
   "skipped": {
-    "notAlertable": 0,
+    "notAlertable": 2,
     "restricted": 0,
     "alreadySent": 0,
     "duplicate": 0
   },
   "jobs": [
     {
-      "companyName": "한국수자원공사",
-      "title": "한국수자원공사 2026년 하반기 AI체험형 인턴 채용공고",
-      "sourceName": "Incruit",
-      "sourceUrl": "https://lab.incruit.com/jobs/2611190003008",
-      "deadlineAt": "2026-12-04T14:00:00+09:00",
+      "companyName": "한국문학번역원",
+      "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307686",
+      "deadlineAt": "2026-12-15T14:00:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ELIGIBLE",
-      "itRole": "AI, 전산"
+      "itRole": "정보기술"
     },
     {
-      "companyName": "네이버웹툰",
-      "title": "[2027 상반기 채용연계형 인턴십] AI Researcher",
-      "sourceName": "Inthiswork",
-      "sourceUrl": "https://inthiswork.com/archives/424227",
-      "deadlineAt": "2026-12-06T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "네이버웹툰",
-      "title": "[2027 상반기 채용연계형 인턴십] Search Intelligence Engineer",
-      "sourceName": "Inthiswork",
-      "sourceUrl": "https://inthiswork.com/archives/424224",
-      "deadlineAt": "2026-12-06T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "NAVER Cloud",
-      "title": "음성 AI 기술 연구 (체험형 인턴)",
-      "sourceName": "Inthiswork",
-      "sourceUrl": "https://inthiswork.com/archives/425548",
-      "deadlineAt": "2026-12-09T18:00:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "넥스트그라운드",
-      "title": "[인턴] 프론트엔드 개발자",
-      "sourceName": "Wanted",
-      "sourceUrl": "https://www.wanted.co.kr/wd/400624",
-      "deadlineAt": "2026-12-11T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "카운터포인트리서치",
-      "title": "[인턴] Front-end Engineer (전환형)",
-      "sourceName": "Wanted",
-      "sourceUrl": "https://www.wanted.co.kr/wd/399947",
-      "deadlineAt": "2026-12-12T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "롯데정보통신(주)",
-      "title": "2026년 12월 롯데이노베이트 신입사원 채용 일반전형",
-      "sourceName": "Incruit",
-      "sourceUrl": "https://jlab.incruit.com/jobs/2612010004881",
-      "deadlineAt": "2026-12-14T18:00:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "Software (K-7 IS팀), Software (백화점IS팀), Software (GRS IS팀), Software(물산IS담당), Software(지주IS팀), 웹서비스 개발(SI 2팀), 표준기술 설계/개발(SI기술팀)"
-    },
-    {
-      "companyName": "캐논코리아",
-      "title": "2026년 12월 신입사원 채용 인턴전형(채용연계형)",
+      "companyName": "JW",
+      "title": "2027년 1차 신입/경력 채용",
       "sourceName": "Jasoseol",
-      "sourceUrl": "https://secure.jasoseol.com/recruit/107454",
-      "deadlineAt": "2026-12-15T18:00:00+09:00",
+      "sourceUrl": "https://jasoseol.com/recruit/107395",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "[JW중외제약] Bioinformatician, [JW중외제약] AI연구원, [JW생명과학] IT담당, [JW홀딩스] AI 분석/기술"
+    },
+    {
+      "companyName": "한국저작권위원회",
+      "title": "한국저작권위원회 2026년 제4차 직원 채용",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307729",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "IT개발운영, 솔루션개발, 연구개발(S/W)"
+      "itRole": "정보기술"
     },
     {
-      "companyName": "(주)맥사이언스",
-      "title": "(주)맥사이언스 소프트웨어 개발자 채용",
-      "sourceName": "Saramin",
-      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55730316",
-      "deadlineAt": "2026-12-21T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "(주)씨앤지마이크로웨이브",
-      "title": "S/W 소프트웨어 개발(신입)",
-      "sourceName": "Saramin",
-      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55714706",
-      "deadlineAt": "2026-12-31T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "(주)지구소프트",
-      "title": "Java 웹 개발자 신입/경력직 채용",
-      "sourceName": "JobKorea",
-      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50466068?sc=640",
-      "deadlineAt": "2027-01-01T23:59:00+09:00",
+      "companyName": "당근",
+      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/368644",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ELIGIBLE"
     }

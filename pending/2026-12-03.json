@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "batches": [
+    "2026-12-03"
+  ],
+  "generatedAt": "2026-12-03T13:05:31.715Z",
+  "collectorCount": 1,
+  "skipped": {
+    "notAlertable": 2,
+    "restricted": 0,
+    "alreadySent": 0,
+    "duplicate": 0
+  },
+  "jobs": [
+    {
+      "companyName": "한국문학번역원",
+      "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307686",
+      "deadlineAt": "2026-12-15T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "정보기술"
+    },
+    {
+      "companyName": "JW",
+      "title": "2027년 1차 신입/경력 채용",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://jasoseol.com/recruit/107395",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "[JW중외제약] Bioinformatician, [JW중외제약] AI연구원, [JW생명과학] IT담당, [JW홀딩스] AI 분석/기술"
+    },
+    {
+      "companyName": "한국저작권위원회",
+      "title": "한국저작권위원회 2026년 제4차 직원 채용",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307729",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY",
+      "itRole": "정보기술"
+    },
+    {
+      "companyName": "당근",
+      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/368644",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ]
+}
