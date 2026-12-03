@@ -1,0 +1,75 @@
+{
+  "kind": "reviewer",
+  "slot": 2,
+  "date": "2026-12-03",
+  "receivedAt": "2026-12-03T13:23:48.615Z",
+  "jobs": [
+    {
+      "companyName": "디와이",
+      "title": "2026년 DY 하반기 수시채용 (IT, 자금)",
+      "sourceName": "Catch",
+      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584377",
+      "deadlineAt": "2026-12-10T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "IT"
+    },
+    {
+      "companyName": "한국문학번역원",
+      "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307686",
+      "deadlineAt": "2026-12-15T14:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "정보기술"
+    },
+    {
+      "companyName": "(주)웅진",
+      "title": "[신입] 2027년 상반기 채용연계형 인턴(Cloud Architect )",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://lab.incruit.com/jobs/2612010001027",
+      "deadlineAt": "2026-12-15T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "카카오뱅크",
+      "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426507",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "JW",
+      "title": "2027년 1차 신입/경력 채용",
+      "sourceName": "Jasoseol",
+      "sourceUrl": "https://jasoseol.com/recruit/107395",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "[JW중외제약] Bioinformatician, [JW중외제약] AI연구원, [JW생명과학] IT담당, [JW홀딩스] AI 분석/기술"
+    },
+    {
+      "companyName": "당근",
+      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/368644",
+      "deadlineAt": "2026-12-27T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "오피스뷰",
+      "title": "오피스뷰에서 원격 솔루션 윈도우 소프트웨어 개발자를 찾아요",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55731515&referNonce=&t_category=domestic&t_content=generic",
+      "deadlineAt": "2027-01-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
