@@ -981,14 +981,6 @@
       "sentOn": "2026-11-18"
     },
     {
-      "companyName": "EY한영",
-      "title": "금융감사부문 IT 시스템 및 규제 프로젝트 인턴",
-      "sourceUrl": "https://linkareer.com/activity/365469",
-      "deadlineAt": "2026-11-26T23:59:00+09:00",
-      "applicationStartAt": null,
-      "sentOn": "2026-11-19"
-    },
-    {
       "companyName": "당근마켓",
       "title": "Software Engineer, Backend(인턴) - 숏폼",
       "sourceUrl": "https://linkareer.com/activity/365314",
@@ -2044,6 +2036,15 @@
         "2026-12-02"
       ],
       "status": "SENT"
+    },
+    "2026-12-04": {
+      "mode": "live",
+      "status": "CLAIMED",
+      "batches": [
+        "2026-12-03"
+      ],
+      "at": "2026-12-03T23:00:01.454Z",
+      "runId": "47221521860"
     }
   }
 }
