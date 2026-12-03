@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-03"
   ],
-  "generatedAt": "2026-12-03T13:06:20.921Z",
-  "collectorCount": 2,
+  "generatedAt": "2026-12-03T13:06:52.130Z",
+  "collectorCount": 3,
   "skipped": {
     "notAlertable": 4,
     "restricted": 0,
@@ -23,6 +23,15 @@
       "itRole": "IT"
     },
     {
+      "companyName": "GC녹십자",
+      "title": "[계약] SAP HR 시스템(SuccessFactors) 운영 담당자 (본사)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426853",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
       "companyName": "한국문학번역원",
       "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
       "sourceName": "JOB-ALIO",
@@ -31,6 +40,15 @@
       "rolling": false,
       "careerScope": "NEW_GRAD_ELIGIBLE",
       "itRole": "정보기술"
+    },
+    {
+      "companyName": "카카오뱅크",
+      "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426507",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
     },
     {
       "companyName": "JW",
