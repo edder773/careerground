@@ -1,0 +1,27 @@
+{
+  "kind": "collector",
+  "slot": 3,
+  "date": "2026-12-03",
+  "receivedAt": "2026-12-03T13:06:30.943Z",
+  "jobs": [
+    {
+      "companyName": "카카오뱅크",
+      "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426507",
+      "deadlineAt": "2026-12-16T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "GC녹십자",
+      "title": "[계약] SAP HR 시스템(SuccessFactors) 운영 담당자 (본사)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426853",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
