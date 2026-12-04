@@ -1,0 +1,127 @@
+{
+  "kind": "reviewer",
+  "slot": 1,
+  "date": "2026-12-04",
+  "receivedAt": "2026-12-04T13:38:07.798Z",
+  "jobs": [
+    {
+      "companyName": "서울아산병원",
+      "title": "디자인콘텐츠팀 사무직(전산) 모집",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://lab.incruit.com/jobs/2612030004215",
+      "deadlineAt": "2026-12-10T23:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "서울우유협동조합",
+      "title": "2027년 6급 전산관리 직원 모집",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426862",
+      "deadlineAt": "2026-12-11T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "GC녹십자",
+      "title": "[계약] SAP HR 시스템(SuccessFactors) 운영 담당자 (본사)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426853",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "한국보훈복지의료공단",
+      "title": "[중앙보훈병원] 기간제 직원 채용공고(12월)",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307809",
+      "deadlineAt": "2026-12-17T09:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "기간제 기술직(전산담당)"
+    },
+    {
+      "companyName": "(주)한국사이버테크",
+      "title": "시스템엔지니어(SE) 신입사원 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55744279&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "지마켓",
+      "title": "Product Detail & Travel Engineering 백엔드 엔지니어",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/369165",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "에스비앤파트너스",
+      "title": "백엔드/서버 개발자 (신입)",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55706180",
+      "deadlineAt": "2026-12-29T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)인브레인",
+      "title": "응용프로그램, 데이터 개발자 (스마트팩토리, 금융데이터)",
+      "sourceName": "Incruit",
+      "sourceUrl": "https://lab.incruit.com/jobs/2612010002371",
+      "deadlineAt": "2026-12-30T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "리더스시스템즈",
+      "title": "DT 관제 플랫폼/백엔드 개발자 (신입/경력)",
+      "sourceName": "Remember Career",
+      "sourceUrl": "https://career.rememberapp.co.kr/job/posting/358159",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "리더스시스템즈",
+      "title": "Full Stack 개발자 (신입/경력)",
+      "sourceName": "Remember Career",
+      "sourceUrl": "https://career.rememberapp.co.kr/job/posting/358155",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "시크릿코드(주)",
+      "title": "[시크릿코드] 업무시스템 개발·유지보수 신입 개발자 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55742517&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)스칼라웍스",
+      "title": "Web Application Service 개발자 인턴십(신입/경력)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55743511&referNonce=dcec40225288faf92738&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "deadlineAt": "2027-01-02T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)로크미디어",
+      "title": "[로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50479346?PageGbn=MST&sc=226",
+      "deadlineAt": "2027-01-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    }
+  ],
+  "rejected": []
+}
