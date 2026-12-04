@@ -1,98 +1,31 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "batches": [
-    "2026-12-03"
+    "2026-12-04"
   ],
-  "generatedAt": "2026-12-03T23:00:01.454Z",
-  "collectorCount": 5,
+  "generatedAt": "2026-12-04T13:02:26.093Z",
+  "collectorCount": 1,
   "skipped": {
-    "notAlertable": 5,
+    "notAlertable": 2,
     "restricted": 0,
     "alreadySent": 0,
     "duplicate": 0
   },
   "jobs": [
     {
-      "companyName": "디와이",
-      "title": "2026년 DY 하반기 수시채용 (IT, 자금)",
-      "sourceName": "Catch",
-      "sourceUrl": "https://www.catch.co.kr/NCS/RecruitInfoDetails/584377",
-      "deadlineAt": "2026-12-10T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE",
-      "itRole": "IT"
-    },
-    {
-      "companyName": "GC녹십자",
-      "title": "[계약] SAP HR 시스템(SuccessFactors) 운영 담당자 (본사)",
-      "sourceName": "Inthiswork",
-      "sourceUrl": "https://inthiswork.com/archives/426853",
-      "deadlineAt": "2026-12-13T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "한국문학번역원",
-      "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
-      "sourceName": "JOB-ALIO",
-      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307686",
-      "deadlineAt": "2026-12-15T14:00:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE",
-      "itRole": "정보기술"
-    },
-    {
-      "companyName": "(주)웅진",
-      "title": "[신입] 2027년 상반기 채용연계형 인턴(Cloud Architect )",
-      "sourceName": "Incruit",
-      "sourceUrl": "https://lab.incruit.com/jobs/2612010001027",
-      "deadlineAt": "2026-12-15T23:59:00+09:00",
+      "companyName": "(주)로크미디어",
+      "title": "[로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50479346?PageGbn=MST&sc=226",
+      "deadlineAt": "2027-01-31T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY"
     },
     {
-      "companyName": "카카오뱅크",
-      "title": "사내 서비스 백엔드 엔지니어 (채용연계형 인턴)",
-      "sourceName": "Inthiswork",
-      "sourceUrl": "https://inthiswork.com/archives/426507",
-      "deadlineAt": "2026-12-16T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY"
-    },
-    {
-      "companyName": "JW",
-      "title": "2027년 1차 신입/경력 채용",
-      "sourceName": "Jasoseol",
-      "sourceUrl": "https://jasoseol.com/recruit/107395",
-      "deadlineAt": "2026-12-16T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE",
-      "itRole": "[JW중외제약] Bioinformatician, [JW중외제약] AI연구원, [JW생명과학] IT담당, [JW홀딩스] AI 분석/기술"
-    },
-    {
-      "companyName": "한국저작권위원회",
-      "title": "한국저작권위원회 2026년 제4차 직원 채용",
-      "sourceName": "JOB-ALIO",
-      "sourceUrl": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=307729",
-      "deadlineAt": "2026-12-18T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ONLY",
-      "itRole": "정보기술"
-    },
-    {
-      "companyName": "당근",
-      "title": "Software Engineer, Backend (인턴) - 서비스 코어 (지도)",
-      "sourceName": "Linkareer",
-      "sourceUrl": "https://linkareer.com/activity/368644",
-      "deadlineAt": "2026-12-27T23:59:00+09:00",
-      "rolling": false,
-      "careerScope": "NEW_GRAD_ELIGIBLE"
-    },
-    {
-      "companyName": "오피스뷰",
-      "title": "오피스뷰에서 원격 솔루션 윈도우 소프트웨어 개발자를 찾아요",
-      "sourceName": "Saramin",
-      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=location-job&cns=recently-list&rec_idx=55731515&referNonce=&t_category=domestic&t_content=generic",
+      "companyName": "(주)티피씨",
+      "title": "[티피씨/LIKEY] 웹 프론트엔드 개발자 (신입·주니어) 채용",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477966",
       "deadlineAt": "2027-01-31T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ELIGIBLE"

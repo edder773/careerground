@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "batches": [
+    "2026-12-04"
+  ],
+  "generatedAt": "2026-12-04T13:02:26.093Z",
+  "collectorCount": 1,
+  "skipped": {
+    "notAlertable": 2,
+    "restricted": 0,
+    "alreadySent": 0,
+    "duplicate": 0
+  },
+  "jobs": [
+    {
+      "companyName": "(주)로크미디어",
+      "title": "[로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입)",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://m.jobkorea.co.kr/Recruit/GI_Read/50479346?PageGbn=MST&sc=226",
+      "deadlineAt": "2027-01-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "(주)티피씨",
+      "title": "[티피씨/LIKEY] 웹 프론트엔드 개발자 (신입·주니어) 채용",
+      "sourceName": "JobKorea",
+      "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477966",
+      "deadlineAt": "2027-01-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ]
+}
