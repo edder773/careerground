@@ -577,6 +577,23 @@
       "fingerprint": "7592a039de9d6db264766f2d3f243f92b4a54a87a314b870eec3b99af507f526",
       "codeSha": "191ad3d761e67445d96766feae0d632da67c11e4",
       "runId": "47116411602"
+    },
+    "2026-12-04": {
+      "mode": "live",
+      "trigger": "manual",
+      "at": "2026-12-04T13:54:39.766Z",
+      "jobCount": 13,
+      "heldCount": 0,
+      "reviewCount": 3,
+      "batches": [
+        "2026-12-04"
+      ],
+      "status": "SENT",
+      "destination": "test",
+      "batchDate": "2026-12-04",
+      "fingerprint": "546440cfa51d00353869425e79b503de62913b43862dd85a1bfe105658edd35d",
+      "codeSha": "191ad3d761e67445d96766feae0d632da67c11e4",
+      "runId": "47348393216"
     }
   }
 }
