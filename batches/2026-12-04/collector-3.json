@@ -1,0 +1,63 @@
+{
+  "kind": "collector",
+  "slot": 3,
+  "date": "2026-12-04",
+  "receivedAt": "2026-12-04T13:18:35.672Z",
+  "jobs": [
+    {
+      "companyName": "에스비앤파트너스",
+      "title": "백엔드/서버 개발자 (신입)",
+      "sourceName": "Jumpit",
+      "sourceUrl": "https://jumpit.saramin.co.kr/position/55706180",
+      "deadlineAt": "2026-12-29T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "GC녹십자",
+      "title": "[계약] SAP HR 시스템(SuccessFactors) 운영 담당자 (본사)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426853",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "GC녹십자",
+      "title": "[계약] R&D AI&Data Science센터 의료영상 AI 연구원 (본사)",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426856",
+      "deadlineAt": "2026-12-13T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "서울우유협동조합",
+      "title": "2027년 6급 전산관리 직원 모집",
+      "sourceName": "Inthiswork",
+      "sourceUrl": "https://inthiswork.com/archives/426862",
+      "deadlineAt": "2026-12-11T18:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "리더스시스템즈",
+      "title": "Full Stack 개발자 (신입/경력)",
+      "sourceName": "Remember Career",
+      "sourceUrl": "https://career.rememberapp.co.kr/job/posting/358155",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "리더스시스템즈",
+      "title": "DT 관제 플랫폼/백엔드 개발자 (신입/경력)",
+      "sourceName": "Remember Career",
+      "sourceUrl": "https://career.rememberapp.co.kr/job/posting/358159",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    }
+  ],
+  "rejected": []
+}
