@@ -1,0 +1,46 @@
+{
+  "kind": "collector",
+  "slot": 5,
+  "date": "2026-12-04",
+  "receivedAt": "2026-12-04T13:05:07.836Z",
+  "jobs": [
+    {
+      "companyName": "핀다",
+      "title": "[오픈업] Product Engineer",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/368618",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)메이아이",
+      "title": "메이아이 주니어 소프트웨어 엔지니어 (Junior Software Engineer) · 채용 전환형 인턴",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/368251",
+      "deadlineAt": null,
+      "rolling": true,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "지마켓",
+      "title": "Product Detail & Travel Engineering 백엔드 엔지니어",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/369165",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "한국보훈복지의료공단",
+      "title": "[중앙보훈병원] 기간제 직원 채용공고(12월)",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307809",
+      "deadlineAt": "2026-12-17T09:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "기간제 기술직(전산담당)"
+    }
+  ],
+  "rejected": []
+}
