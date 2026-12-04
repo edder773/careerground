@@ -3,8 +3,8 @@
   "batches": [
     "2026-12-04"
   ],
-  "generatedAt": "2026-12-04T13:02:26.093Z",
-  "collectorCount": 1,
+  "generatedAt": "2026-12-04T13:04:11.188Z",
+  "collectorCount": 2,
   "skipped": {
     "notAlertable": 2,
     "restricted": 0,
@@ -12,6 +12,33 @@
     "duplicate": 0
   },
   "jobs": [
+    {
+      "companyName": "(주)한국사이버테크",
+      "title": "시스템엔지니어(SE) 신입사원 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55744279&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "시크릿코드(주)",
+      "title": "[시크릿코드] 업무시스템 개발·유지보수 신입 개발자 채용",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?cn=job-industry&cns=recently-list&rec_idx=55742517&referNonce=&t_category=job_recruit&t_content=generic",
+      "deadlineAt": "2026-12-31T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
+    {
+      "companyName": "(주)스칼라웍스",
+      "title": "Web Application Service 개발자 인턴십(신입/경력)",
+      "sourceName": "Saramin",
+      "sourceUrl": "https://m.saramin.co.kr/job-search/view?rec_idx=55743511&referNonce=dcec40225288faf92738&t_category=job_recruit&t_content=SRI_M_050_2LV-JOB_MIX_RCT_NONMEM",
+      "deadlineAt": "2027-01-02T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
+    },
     {
       "companyName": "(주)로크미디어",
       "title": "[로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입)",
