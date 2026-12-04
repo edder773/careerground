@@ -3,15 +3,25 @@
   "batches": [
     "2026-12-04"
   ],
-  "generatedAt": "2026-12-04T13:04:11.188Z",
-  "collectorCount": 2,
+  "generatedAt": "2026-12-04T13:05:26.036Z",
+  "collectorCount": 3,
   "skipped": {
-    "notAlertable": 2,
+    "notAlertable": 4,
     "restricted": 0,
     "alreadySent": 0,
     "duplicate": 0
   },
   "jobs": [
+    {
+      "companyName": "한국보훈복지의료공단",
+      "title": "[중앙보훈병원] 기간제 직원 채용공고(12월)",
+      "sourceName": "JOB-ALIO",
+      "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307809",
+      "deadlineAt": "2026-12-17T09:00:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE",
+      "itRole": "기간제 기술직(전산담당)"
+    },
     {
       "companyName": "(주)한국사이버테크",
       "title": "시스템엔지니어(SE) 신입사원 채용",
@@ -20,6 +30,15 @@
       "deadlineAt": "2026-12-18T23:59:00+09:00",
       "rolling": false,
       "careerScope": "NEW_GRAD_ONLY"
+    },
+    {
+      "companyName": "지마켓",
+      "title": "Product Detail & Travel Engineering 백엔드 엔지니어",
+      "sourceName": "Linkareer",
+      "sourceUrl": "https://linkareer.com/activity/369165",
+      "deadlineAt": "2026-12-18T23:59:00+09:00",
+      "rolling": false,
+      "careerScope": "NEW_GRAD_ELIGIBLE"
     },
     {
       "companyName": "시크릿코드(주)",
