@@ -13,8 +13,8 @@ describe('job alert workflow', () => {
       const source = readFileSync(path, 'utf8');
       const triggers = source.split('\non:\n')[1]?.split('\npermissions:')[0];
       expect(triggers).toBeDefined();
-      expect(triggers).not.toMatch(/^  (?:schedule|issues|workflow_run|repository_dispatch):/mu);
-      expect(triggers).toMatch(/^  workflow_dispatch:/mu);
+      expect(triggers).not.toMatch(/^ {2}(?:schedule|issues|workflow_run|repository_dispatch):/mu);
+      expect(triggers).toMatch(/^ {2}workflow_dispatch:/mu);
     }
   });
   it('keeps one-line run commands free of YAML comment markers', () => {

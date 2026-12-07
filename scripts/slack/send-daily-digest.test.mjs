@@ -221,8 +221,8 @@ describe('daily Slack digest', () => {
       new URL('../../.github/actions/sync-incident/action.yml', import.meta.url),
       'utf8',
     );
-    expect(workflow).toMatch(/^  workflow_dispatch:/mu);
-    expect(workflow).not.toMatch(/^  (?:schedule|workflow_run|repository_dispatch):/mu);
+    expect(workflow).toMatch(/^ {2}workflow_dispatch:/mu);
+    expect(workflow).not.toMatch(/^ {2}(?:schedule|workflow_run|repository_dispatch):/mu);
     expect(workflow).toContain('Hold the early reservation until 08:00 KST');
     expect(workflow).toContain(
       "SLACK_DIGEST_REQUIRE_FRESH_JOBS: ${{ github.event_name != 'workflow_dispatch'",
