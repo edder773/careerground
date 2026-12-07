@@ -1,9 +1,6 @@
 name: Job alert test and release
 
 on:
-  schedule:
-    - cron: '0 21 * * 1-5'
-      timezone: 'Asia/Seoul'
   workflow_dispatch:
     inputs:
       mode:

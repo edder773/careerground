@@ -1,18 +1,6 @@
 name: Daily CareerGround Slack digest
 
 on:
-  workflow_run:
-    workflows: ['Production SLO smoke']
-    types: [completed]
-  repository_dispatch:
-    types: [jobs-v5-published]
-  schedule:
-    # GitHub documents that top-of-hour schedules can be delayed or dropped.
-    # Reserve one runner off-peak, hold it until 08:00, and retain one watchdog.
-    - cron: '55 7 * * 1-5'
-      timezone: 'Asia/Seoul'
-    - cron: '30 8 * * 1-5'
-      timezone: 'Asia/Seoul'
   workflow_dispatch:
     inputs:
       force:
