@@ -212,7 +212,7 @@ describe('daily Slack digest', () => {
     expect(workflow).not.toContain('baeumzip.site');
   });
 
-  it('uses one off-peak reservation and one watchdog schedule in Seoul', async () => {
+  it('keeps the legacy digest available only as a manual workflow', async () => {
     const workflow = await readFile(
       new URL('../../.github/workflows/daily-slack-digest.yml', import.meta.url),
       'utf8',
@@ -221,10 +221,8 @@ describe('daily Slack digest', () => {
       new URL('../../.github/actions/sync-incident/action.yml', import.meta.url),
       'utf8',
     );
-    expect(workflow).toContain("cron: '55 7 * * 1-5'");
-    expect(workflow).toContain("cron: '30 8 * * 1-5'");
-    expect(workflow).toContain("timezone: 'Asia/Seoul'");
-    expect(workflow.match(/timezone: 'Asia\/Seoul'/g)).toHaveLength(2);
+    expect(workflow).toMatch(/^  workflow_dispatch:/mu);
+    expect(workflow).not.toMatch(/^  (?:schedule|workflow_run|repository_dispatch):/mu);
     expect(workflow).toContain('Hold the early reservation until 08:00 KST');
     expect(workflow).toContain(
       "SLACK_DIGEST_REQUIRE_FRESH_JOBS: ${{ github.event_name != 'workflow_dispatch'",
@@ -233,8 +231,6 @@ describe('daily Slack digest', () => {
     expect(workflow).toContain('timeout-minutes: 25');
     expect(workflow).toContain('SLACK_DIGEST_REQUIRE_FRESH_JOBS:');
     expect(workflow).toContain('SLACK_DIGEST_DRY_RUN:');
-    expect(workflow).toContain("workflows: ['Production SLO smoke']");
-    expect(workflow).toContain('types: [jobs-v5-published]');
     expect(workflow).toContain('SLACK_DIGEST_WINDOW_START:');
     expect(workflow).toContain('SLACK_DIGEST_FRESH_UNTIL:');
     expect(workflow).toContain('inputs.dry_run');

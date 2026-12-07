@@ -4,11 +4,6 @@ name: Job alert
 # Submissions only rebuild today's candidate list. Production requires the
 # same batch and code to have passed the test-channel release gate.
 on:
-  issues:
-    types: [opened, edited, reopened]
-  schedule:
-    - cron: '0 8 * * 1-5'
-      timezone: 'Asia/Seoul'
   workflow_dispatch:
     inputs:
       dry_run:
